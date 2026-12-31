@@ -1,0 +1,86 @@
+[
+ {
+  "day": "2026-10-06",
+  "status": "closed",
+  "why": "",
+  "entry": 31482.75,
+  "size": 336.97,
+  "exit_day": "2026-10-07",
+  "exit": 31403.0,
+  "nights": 1,
+  "added": "2026-12-31 02:41",
+  "live": false
+ },
+ {
+  "day": "2026-10-14",
+  "status": "closed",
+  "why": "",
+  "entry": 30159.5,
+  "size": 283.72,
+  "exit_day": "2026-10-15",
+  "exit": 30165.25,
+  "nights": 1,
+  "added": "2026-12-31 02:41",
+  "live": false
+ },
+ {
+  "day": "2026-10-16",
+  "status": "closed",
+  "why": "",
+  "entry": 29403.0,
+  "size": 312.03,
+  "exit_day": "2026-10-20",
+  "exit": 29670.0,
+  "nights": 2,
+  "added": "2026-12-31 02:41",
+  "live": false
+ },
+ {
+  "day": "2026-10-22",
+  "status": "closed",
+  "why": "",
+  "entry": 29132.5,
+  "size": 372.06,
+  "exit_day": "2026-10-26",
+  "exit": 29441.75,
+  "nights": 2,
+  "added": "2026-12-31 02:41",
+  "live": false
+ },
+ {
+  "day": "2026-11-02",
+  "status": "closed",
+  "why": "",
+  "entry": 28124.0,
+  "size": 476.98,
+  "exit_day": "2026-11-04",
+  "exit": 28567.25,
+  "nights": 2,
+  "added": "2026-12-31 02:41",
+  "live": false
+ },
+ {
+  "day": "2026-11-16",
+  "status": "closed",
+  "why": "",
+  "entry": 27263.75,
+  "size": 546.07,
+  "exit_day": "2026-11-17",
+  "exit": 27032.75,
+  "nights": 1,
+  "added": "2026-12-31 02:41",
+  "live": false
+ },
+ {
+  "day": "2026-11-19",
+  "status": "closed",
+  "why": "",
+  "entry": 26592.0,
+  "size": 590.37,
+  "exit_day": "2026-11-23",
+  "exit": 26822.25,
+  "nights": 2,
+  "added": "2026-12-31 02:41",
+  "live": false
+ }
+]

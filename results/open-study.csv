@@ -1,0 +1,505 @@
+signal,move,exit,condition,trades_2016_2019,per_trade,times,trades_2020_2022,per_trade,times
+right away,0.08,1x,none,927,-0.0129,-4.895,703,-0.00835,-2.764
+right away,0.08,1x,with the 4-hour bias,426,-0.01796,-4.639,364,-0.01029,-2.448
+right away,0.08,1x,overnight low taken,204,-0.01161,-2.051,156,-0.00918,-1.432
+right away,0.08,1x,opened above yesterday's close,449,-0.01508,-3.99,362,-0.01461,-3.482
+right away,0.08,1x,opened below yesterday's close,478,-0.01085,-2.951,339,-0.00121,-0.28
+right away,0.08,1x,yesterday closed up,451,-0.0121,-3.202,415,-0.00259,-0.658
+right away,0.08,1x,calm pre-market,558,-0.01188,-3.497,423,-0.00937,-2.409
+right away,0.08,2x,none,927,-0.01083,-2.914,703,-0.003,-0.696
+right away,0.08,2x,with the 4-hour bias,426,-0.01966,-3.704,364,-0.00216,-0.359
+right away,0.08,2x,overnight low taken,204,-0.00886,-1.106,156,-0.00303,-0.33
+right away,0.08,2x,opened above yesterday's close,449,-0.01437,-2.72,362,-0.00886,-1.501
+right away,0.08,2x,opened below yesterday's close,478,-0.00751,-1.436,339,0.00374,0.593
+right away,0.08,2x,yesterday closed up,451,-0.013,-2.455,415,0.0055,0.96
+right away,0.08,2x,calm pre-market,558,-0.00959,-1.996,423,-0.00918,-1.686
+right away,0.08,16:00,none,927,-0.01339,-1.389,703,0.00504,0.435
+right away,0.08,16:00,with the 4-hour bias,426,-0.02351,-2.1,364,0.01454,0.831
+right away,0.08,16:00,overnight low taken,204,-0.00952,-0.412,156,0.00433,0.187
+right away,0.08,16:00,opened above yesterday's close,449,-0.03622,-3.891,362,-0.00076,-0.053
+right away,0.08,16:00,opened below yesterday's close,478,0.00806,0.489,339,0.01176,0.635
+right away,0.08,16:00,yesterday closed up,451,-0.02996,-2.907,415,0.0175,1.065
+right away,0.08,16:00,calm pre-market,558,-0.01908,-1.864,423,-0.0009,-0.067
+right away,0.15,1x,none,933,-0.01967,-4.013,714,-0.00595,-1.059
+right away,0.15,1x,with the 4-hour bias,451,-0.02142,-3.035,362,-0.00115,-0.145
+right away,0.15,1x,overnight low taken,336,-0.01422,-1.735,245,-0.01385,-1.445
+right away,0.15,1x,opened above yesterday's close,467,-0.02255,-3.258,390,0.00034,0.044
+right away,0.15,1x,opened below yesterday's close,466,-0.01679,-2.417,322,-0.01265,-1.515
+right away,0.15,1x,yesterday closed up,466,-0.01545,-2.224,387,0.00057,0.075
+right away,0.15,1x,calm pre-market,558,-0.01521,-2.399,423,-0.00962,-1.317
+right away,0.15,2x,none,933,-0.00866,-1.252,714,-0.00592,-0.747
+right away,0.15,2x,with the 4-hour bias,451,-0.00679,-0.678,362,-0.00074,-0.066
+right away,0.15,2x,overnight low taken,336,0.00591,0.502,245,-0.01036,-0.772
+right away,0.15,2x,opened above yesterday's close,467,-0.02626,-2.781,390,-0.00274,-0.254
+right away,0.15,2x,opened below yesterday's close,466,0.00897,0.891,322,-0.00885,-0.755
+right away,0.15,2x,yesterday closed up,466,-0.00826,-0.843,387,-0.00666,-0.619
+right away,0.15,2x,calm pre-market,558,-0.01335,-1.509,423,-0.01306,-1.287
+right away,0.15,16:00,none,933,-0.00079,-0.061,714,0.00521,0.369
+right away,0.15,16:00,with the 4-hour bias,451,0.00015,0.009,362,0.01982,0.952
+right away,0.15,16:00,overnight low taken,336,0.01222,0.565,245,0.01524,0.639
+right away,0.15,16:00,opened above yesterday's close,467,-0.01212,-0.708,390,-0.00573,-0.351
+right away,0.15,16:00,opened below yesterday's close,466,0.01056,0.545,322,0.01946,0.801
+right away,0.15,16:00,yesterday closed up,466,-0.01674,-1.068,387,0.00435,0.223
+right away,0.15,16:00,calm pre-market,558,-0.00744,-0.513,423,-0.00982,-0.605
+right away,0.25,1x,none,829,-0.02386,-2.784,630,-0.02228,-2.275
+right away,0.25,1x,with the 4-hour bias,390,-0.01239,-0.987,312,-0.00888,-0.633
+right away,0.25,1x,overnight low taken,427,-0.02878,-2.418,300,-0.02645,-1.876
+right away,0.25,1x,opened above yesterday's close,413,-0.00895,-0.736,337,-0.01178,-0.875
+right away,0.25,1x,opened below yesterday's close,416,-0.03867,-3.205,292,-0.0336,-2.352
+right away,0.25,1x,yesterday closed up,412,-0.02895,-2.377,329,-0.00921,-0.674
+right away,0.25,1x,calm pre-market,475,-0.02772,-2.464,356,-0.01571,-1.211
+right away,0.25,2x,none,829,-0.02585,-2.293,630,-0.01489,-1.123
+right away,0.25,2x,with the 4-hour bias,390,-0.0215,-1.303,312,0.009,0.463
+right away,0.25,2x,overnight low taken,427,-0.02483,-1.586,300,-0.01253,-0.655
+right away,0.25,2x,opened above yesterday's close,413,-0.01953,-1.231,337,-0.01383,-0.762
+right away,0.25,2x,opened below yesterday's close,416,-0.03213,-2.003,292,-0.01529,-0.784
+right away,0.25,2x,yesterday closed up,412,-0.04272,-2.729,329,0.0016,0.085
+right away,0.25,2x,calm pre-market,475,-0.02932,-2.016,356,-0.00907,-0.519
+right away,0.25,16:00,none,829,-0.03202,-2.095,630,-0.0141,-0.824
+right away,0.25,16:00,with the 4-hour bias,390,-0.02007,-0.853,312,0.01567,0.6
+right away,0.25,16:00,overnight low taken,427,-0.04206,-2.266,300,-0.01514,-0.633
+right away,0.25,16:00,opened above yesterday's close,413,-0.02117,-0.934,337,-0.0033,-0.144
+right away,0.25,16:00,opened below yesterday's close,416,-0.04279,-2.082,292,-0.02574,-0.996
+right away,0.25,16:00,yesterday closed up,412,-0.06638,-3.633,329,0.00267,0.106
+right away,0.25,16:00,calm pre-market,475,-0.0342,-1.987,356,-0.02178,-1.041
+back at the open,0.08,1x,none,575,-0.04171,-5.057,459,-0.00484,-0.517
+back at the open,0.08,1x,with the 4-hour bias,267,-0.03671,-2.997,239,-0.00201,-0.154
+back at the open,0.08,1x,overnight low taken,166,-0.03821,-2.203,129,0.00944,0.491
+back at the open,0.08,1x,opened above yesterday's close,283,-0.06071,-5.267,241,-0.01879,-1.443
+back at the open,0.08,1x,opened below yesterday's close,292,-0.02331,-1.991,218,0.01058,0.788
+back at the open,0.08,1x,yesterday closed up,293,-0.05171,-4.5,281,-0.00706,-0.591
+back at the open,0.08,1x,calm pre-market,355,-0.04435,-4.343,271,-0.00835,-0.711
+back at the open,0.08,2x,none,575,-0.04564,-4.312,459,0.00169,0.131
+back at the open,0.08,2x,with the 4-hour bias,267,-0.03238,-2.027,239,0.01266,0.695
+back at the open,0.08,2x,overnight low taken,166,-0.02694,-1.194,129,0.02664,0.988
+back at the open,0.08,2x,opened above yesterday's close,283,-0.06927,-4.819,241,-0.01267,-0.723
+back at the open,0.08,2x,opened below yesterday's close,292,-0.02274,-1.476,218,0.01756,0.919
+back at the open,0.08,2x,yesterday closed up,293,-0.06052,-4.257,281,-0.0033,-0.202
+back at the open,0.08,2x,calm pre-market,355,-0.03837,-2.892,271,-0.00412,-0.255
+back at the open,0.08,16:00,none,575,-0.03715,-2.348,459,0.00803,0.44
+back at the open,0.08,16:00,with the 4-hour bias,267,-0.03194,-1.518,239,0.02292,0.882
+back at the open,0.08,16:00,overnight low taken,166,-0.02478,-0.728,129,0.03601,0.983
+back at the open,0.08,16:00,opened above yesterday's close,283,-0.06228,-3.278,241,-0.00337,-0.144
+back at the open,0.08,16:00,opened below yesterday's close,292,-0.01278,-0.51,218,0.02063,0.724
+back at the open,0.08,16:00,yesterday closed up,293,-0.06439,-3.474,281,-0.00828,-0.374
+back at the open,0.08,16:00,calm pre-market,355,-0.03289,-1.753,271,-0.00567,-0.261
+back at the open,0.15,1x,none,391,-0.03025,-2.417,327,-0.02105,-1.557
+back at the open,0.15,1x,with the 4-hour bias,206,-0.00717,-0.415,173,-0.0158,-0.832
+back at the open,0.15,1x,overnight low taken,170,-0.03159,-1.653,120,0.01796,0.792
+back at the open,0.15,1x,opened above yesterday's close,199,-0.04522,-2.578,195,-0.03239,-1.836
+back at the open,0.15,1x,opened below yesterday's close,192,-0.01474,-0.826,132,-0.0043,-0.204
+back at the open,0.15,1x,yesterday closed up,207,-0.02257,-1.341,185,-0.03311,-1.865
+back at the open,0.15,1x,calm pre-market,235,-0.03202,-2.036,191,-0.02719,-1.565
+back at the open,0.15,2x,none,391,-0.01678,-1.02,327,-0.00249,-0.136
+back at the open,0.15,2x,with the 4-hour bias,206,0.00534,0.231,173,0.01816,0.705
+back at the open,0.15,2x,overnight low taken,170,-0.00212,-0.084,120,0.05299,1.666
+back at the open,0.15,2x,opened above yesterday's close,199,-0.04506,-1.987,195,-0.00416,-0.174
+back at the open,0.15,2x,opened below yesterday's close,192,0.01254,0.529,132,-2e-05,-0.001
+back at the open,0.15,2x,yesterday closed up,207,-0.0245,-1.14,185,-0.00216,-0.09
+back at the open,0.15,2x,calm pre-market,235,-0.01476,-0.716,191,-0.02208,-0.969
+back at the open,0.15,16:00,none,391,0.00722,0.304,327,-0.00328,-0.142
+back at the open,0.15,16:00,with the 4-hour bias,206,0.02192,0.718,173,0.01419,0.451
+back at the open,0.15,16:00,overnight low taken,170,0.01915,0.516,120,0.06049,1.447
+back at the open,0.15,16:00,opened above yesterday's close,199,-0.0157,-0.499,195,-0.0298,-1.159
+back at the open,0.15,16:00,opened below yesterday's close,192,0.03099,0.868,132,0.0359,0.838
+back at the open,0.15,16:00,yesterday closed up,207,-0.01396,-0.481,185,-0.01234,-0.42
+back at the open,0.15,16:00,calm pre-market,235,0.00084,0.03,191,-0.01486,-0.541
+back at the open,0.25,1x,none,122,-0.0549,-2.067,92,0.00919,0.292
+back at the open,0.25,1x,with the 4-hour bias,66,-0.01974,-0.539,41,0.0351,0.74
+back at the open,0.25,1x,overnight low taken,70,-0.05362,-1.524,40,6e-05,0.001
+back at the open,0.25,1x,opened above yesterday's close,61,-0.08162,-2.2,61,-0.00954,-0.253
+back at the open,0.25,1x,opened below yesterday's close,61,-0.02818,-0.741,31,0.04606,0.812
+back at the open,0.25,1x,yesterday closed up,70,-0.02861,-0.818,46,-0.00393,-0.088
+back at the open,0.25,1x,calm pre-market,66,-0.06714,-1.899,50,-0.00963,-0.226
+back at the open,0.25,2x,none,122,-0.0313,-0.902,92,0.02302,0.556
+back at the open,0.25,2x,with the 4-hour bias,66,-0.01095,-0.229,41,0.02245,0.362
+back at the open,0.25,2x,overnight low taken,70,-0.01927,-0.423,40,0.02909,0.454
+back at the open,0.25,2x,opened above yesterday's close,61,-0.08602,-1.84,61,0.0034,0.07
+back at the open,0.25,2x,opened below yesterday's close,61,0.02342,0.462,31,0.06163,0.795
+back at the open,0.25,2x,yesterday closed up,70,-0.0327,-0.749,46,-0.0033,-0.056
+back at the open,0.25,2x,calm pre-market,66,-0.01076,-0.218,50,-0.00928,-0.172
+back at the open,0.25,16:00,none,122,-0.06866,-1.905,92,0.00908,0.215
+back at the open,0.25,16:00,with the 4-hour bias,66,-0.04354,-0.824,41,0.03097,0.453
+back at the open,0.25,16:00,overnight low taken,70,-0.0533,-1.169,40,-0.00736,-0.122
+back at the open,0.25,16:00,opened above yesterday's close,61,-0.12105,-2.422,61,0.01878,0.355
+back at the open,0.25,16:00,opened below yesterday's close,61,-0.01627,-0.316,31,-0.01001,-0.141
+back at the open,0.25,16:00,yesterday closed up,70,-0.08144,-2.061,46,-0.01827,-0.299
+back at the open,0.25,16:00,calm pre-market,66,-0.03031,-0.546,50,-0.02186,-0.41
+half back,0.08,1x,none,846,-0.01877,-3.976,638,-0.00305,-0.548
+half back,0.08,1x,with the 4-hour bias,393,-0.02048,-2.959,332,0.00574,0.735
+half back,0.08,1x,overnight low taken,271,-0.0131,-1.341,205,-0.00684,-0.619
+half back,0.08,1x,opened above yesterday's close,411,-0.02015,-3.042,332,-0.00636,-0.82
+half back,0.08,1x,opened below yesterday's close,435,-0.01747,-2.598,304,0.0005,0.063
+half back,0.08,1x,yesterday closed up,419,-0.02288,-3.482,380,0.00561,0.776
+half back,0.08,1x,calm pre-market,515,-0.02358,-4.095,391,-0.00671,-1.003
+half back,0.08,2x,none,846,-0.01776,-2.761,638,-0.00203,-0.258
+half back,0.08,2x,with the 4-hour bias,393,-0.02399,-2.564,332,0.015,1.309
+half back,0.08,2x,overnight low taken,271,-0.00591,-0.437,205,0.00168,0.109
+half back,0.08,2x,opened above yesterday's close,411,-0.02421,-2.732,332,-0.01166,-1.091
+half back,0.08,2x,opened below yesterday's close,435,-0.01167,-1.255,304,0.0092,0.789
+half back,0.08,2x,yesterday closed up,419,-0.02681,-3.064,380,0.00859,0.822
+half back,0.08,2x,calm pre-market,515,-0.0199,-2.582,391,-0.00834,-0.893
+half back,0.08,16:00,none,846,-0.02302,-2.057,638,0.00856,0.608
+half back,0.08,16:00,with the 4-hour bias,393,-0.02406,-1.64,332,0.02796,1.377
+half back,0.08,16:00,overnight low taken,271,-0.00645,-0.287,205,0.03827,1.335
+half back,0.08,16:00,opened above yesterday's close,411,-0.03181,-2.237,332,-0.00215,-0.118
+half back,0.08,16:00,opened below yesterday's close,435,-0.01471,-0.859,304,0.02103,0.961
+half back,0.08,16:00,yesterday closed up,419,-0.04414,-3.392,380,0.0069,0.379
+half back,0.08,16:00,calm pre-market,515,-0.0239,-1.934,391,-0.00235,-0.142
+half back,0.15,1x,none,787,-0.00862,-1.412,604,0.00486,0.7
+half back,0.15,1x,with the 4-hour bias,389,-0.0047,-0.536,320,0.00527,0.557
+half back,0.15,1x,overnight low taken,383,-0.00458,-0.492,263,0.00717,0.654
+half back,0.15,1x,opened above yesterday's close,397,-0.01341,-1.558,338,-0.00301,-0.317
+half back,0.15,1x,opened below yesterday's close,390,-0.00375,-0.432,264,0.01493,1.468
+half back,0.15,1x,yesterday closed up,404,-0.00949,-1.121,331,-0.00169,-0.182
+half back,0.15,1x,calm pre-market,464,-0.00572,-0.748,357,-0.00041,-0.048
+half back,0.15,2x,none,787,-0.00829,-0.988,604,-0.00431,-0.447
+half back,0.15,2x,with the 4-hour bias,389,-0.00993,-0.83,320,0.0046,0.345
+half back,0.15,2x,overnight low taken,383,-0.00927,-0.731,263,0.01009,0.654
+half back,0.15,2x,opened above yesterday's close,397,-0.01368,-1.168,338,-0.00805,-0.618
+half back,0.15,2x,opened below yesterday's close,390,-0.00281,-0.233,264,0.00128,0.089
+half back,0.15,2x,yesterday closed up,404,-0.02982,-2.67,331,-0.01202,-0.954
+half back,0.15,2x,calm pre-market,464,-0.00775,-0.748,357,-0.01146,-0.987
+half back,0.15,16:00,none,787,8e-05,0.006,604,0.01732,1.078
+half back,0.15,16:00,with the 4-hour bias,389,0.00379,0.201,320,0.01729,0.822
+half back,0.15,16:00,overnight low taken,383,-0.00168,-0.085,263,0.05178,1.951
+half back,0.15,16:00,opened above yesterday's close,397,-0.00345,-0.179,338,0.00092,0.047
+half back,0.15,16:00,opened below yesterday's close,390,0.00368,0.183,264,0.03929,1.459
+half back,0.15,16:00,yesterday closed up,404,-0.03322,-2.005,331,-0.00012,-0.006
+half back,0.15,16:00,calm pre-market,464,-0.00561,-0.358,357,0.00332,0.179
+half back,0.25,1x,none,549,-0.01062,-1.186,430,-0.00623,-0.609
+half back,0.25,1x,with the 4-hour bias,279,-0.0073,-0.572,229,-0.01018,-0.726
+half back,0.25,1x,overnight low taken,336,-0.00291,-0.248,230,-0.00575,-0.394
+half back,0.25,1x,opened above yesterday's close,277,-0.01205,-0.952,254,-0.01396,-1.04
+half back,0.25,1x,opened below yesterday's close,272,-0.00917,-0.722,175,0.00639,0.403
+half back,0.25,1x,yesterday closed up,289,-0.01151,-0.931,234,-0.00221,-0.157
+half back,0.25,1x,calm pre-market,307,-0.01208,-1.037,237,-0.01048,-0.796
+half back,0.25,2x,none,549,-0.00982,-0.811,430,-0.00882,-0.632
+half back,0.25,2x,with the 4-hour bias,279,-0.00967,-0.565,229,-0.00201,-0.105
+half back,0.25,2x,overnight low taken,336,-0.00247,-0.155,230,-0.00592,-0.298
+half back,0.25,2x,opened above yesterday's close,277,-0.02452,-1.481,254,-0.01319,-0.721
+half back,0.25,2x,opened below yesterday's close,272,0.00515,0.291,175,-0.00109,-0.05
+half back,0.25,2x,yesterday closed up,289,-0.02573,-1.582,234,-0.00795,-0.416
+half back,0.25,2x,calm pre-market,307,-0.00828,-0.53,237,-0.02693,-1.57
+half back,0.25,16:00,none,549,-0.03011,-1.894,430,0.00654,0.335
+half back,0.25,16:00,with the 4-hour bias,279,-0.02924,-1.274,229,-0.00223,-0.088
+half back,0.25,16:00,overnight low taken,336,-0.02468,-1.273,230,0.02152,0.77
+half back,0.25,16:00,opened above yesterday's close,277,-0.03764,-1.613,254,0.01318,0.506
+half back,0.25,16:00,opened below yesterday's close,272,-0.02244,-1.039,175,-0.0016,-0.054
+half back,0.25,16:00,yesterday closed up,289,-0.04882,-2.389,234,-0.00182,-0.07
+half back,0.25,16:00,calm pre-market,307,-0.02161,-1.105,237,-0.01732,-0.731
+5-minute break,0.08,1x,none,782,-0.01112,-1.47,577,-0.01312,-1.489
+5-minute break,0.08,1x,with the 4-hour bias,372,-0.00025,-0.023,300,-0.00987,-0.788
+5-minute break,0.08,1x,overnight low taken,425,-0.00318,-0.326,281,-0.01205,-1.019
+5-minute break,0.08,1x,opened above yesterday's close,385,-0.02284,-2.071,309,-0.01888,-1.53
+5-minute break,0.08,1x,opened below yesterday's close,397,0.00024,0.023,267,-0.00568,-0.451
+5-minute break,0.08,1x,yesterday closed up,395,-0.0087,-0.824,347,-0.0112,-0.974
+5-minute break,0.08,1x,calm pre-market,500,-0.00513,-0.573,370,-0.0161,-1.54
+5-minute break,0.08,2x,none,782,-0.01163,-1.147,577,0.00473,0.386
+5-minute break,0.08,2x,with the 4-hour bias,372,-0.00191,-0.127,300,0.01275,0.722
+5-minute break,0.08,2x,overnight low taken,425,-0.00093,-0.07,281,0.01461,0.87
+5-minute break,0.08,2x,opened above yesterday's close,385,-0.02143,-1.459,309,-0.00343,-0.201
+5-minute break,0.08,2x,opened below yesterday's close,397,-0.00212,-0.152,267,0.01502,0.849
+5-minute break,0.08,2x,yesterday closed up,395,-0.02588,-1.906,347,0.01387,0.864
+5-minute break,0.08,2x,calm pre-market,500,-0.00393,-0.325,370,-0.0063,-0.441
+5-minute break,0.08,16:00,none,782,-0.01952,-1.493,577,0.01456,0.891
+5-minute break,0.08,16:00,with the 4-hour bias,372,-0.00828,-0.424,300,0.01884,0.844
+5-minute break,0.08,16:00,overnight low taken,425,-0.02299,-1.458,281,0.01787,0.765
+5-minute break,0.08,16:00,opened above yesterday's close,385,-0.02679,-1.416,309,0.00328,0.154
+5-minute break,0.08,16:00,opened below yesterday's close,397,-0.01248,-0.689,267,0.02849,1.127
+5-minute break,0.08,16:00,yesterday closed up,395,-0.0489,-2.994,347,0.01126,0.548
+5-minute break,0.08,16:00,calm pre-market,500,-0.00793,-0.497,370,0.0028,0.15
+5-minute break,0.15,1x,none,763,-0.00448,-0.605,588,-0.0111,-1.321
+5-minute break,0.15,1x,with the 4-hour bias,381,0.00618,0.58,302,-0.01164,-0.954
+5-minute break,0.15,1x,overnight low taken,488,0.00064,0.072,333,-0.00926,-0.877
+5-minute break,0.15,1x,opened above yesterday's close,376,-0.01709,-1.548,331,-0.00893,-0.752
+5-minute break,0.15,1x,opened below yesterday's close,387,0.00777,0.787,256,-0.01311,-1.118
+5-minute break,0.15,1x,yesterday closed up,397,-0.00197,-0.194,325,-0.0017,-0.149
+5-minute break,0.15,1x,calm pre-market,481,-0.00122,-0.138,373,-0.01026,-1.022
+5-minute break,0.15,2x,none,763,0.00246,0.242,588,0.00297,0.256
+5-minute break,0.15,2x,with the 4-hour bias,381,0.00861,0.582,302,-0.00134,-0.08
+5-minute break,0.15,2x,overnight low taken,488,0.01187,0.952,333,0.01529,1.021
+5-minute break,0.15,2x,opened above yesterday's close,376,-0.01279,-0.861,331,-0.00054,-0.033
+5-minute break,0.15,2x,opened below yesterday's close,387,0.01728,1.241,256,0.00839,0.504
+5-minute break,0.15,2x,yesterday closed up,397,-0.01157,-0.859,325,0.01035,0.66
+5-minute break,0.15,2x,calm pre-market,481,0.00785,0.645,373,-0.00755,-0.554
+5-minute break,0.15,16:00,none,763,-0.00164,-0.12,588,0.01245,0.794
+5-minute break,0.15,16:00,with the 4-hour bias,381,0.00993,0.481,302,0.01329,0.607
+5-minute break,0.15,16:00,overnight low taken,488,-0.01273,-0.863,333,0.02462,1.182
+5-minute break,0.15,16:00,opened above yesterday's close,376,-0.00472,-0.225,331,0.00977,0.471
+5-minute break,0.15,16:00,opened below yesterday's close,387,0.00135,0.076,256,0.01683,0.699
+5-minute break,0.15,16:00,yesterday closed up,397,-0.02212,-1.237,325,0.01212,0.588
+5-minute break,0.15,16:00,calm pre-market,481,0.01203,0.712,373,0.00285,0.157
+5-minute break,0.25,1x,none,653,-0.01432,-1.805,516,-0.02273,-2.589
+5-minute break,0.25,1x,with the 4-hour bias,314,-0.00509,-0.437,256,-0.0208,-1.6
+5-minute break,0.25,1x,overnight low taken,471,-0.00578,-0.627,337,-0.02423,-2.319
+5-minute break,0.25,1x,opened above yesterday's close,324,-0.0234,-2.01,288,-0.02486,-1.967
+5-minute break,0.25,1x,opened below yesterday's close,329,-0.00538,-0.498,227,-0.01901,-1.602
+5-minute break,0.25,1x,yesterday closed up,334,-0.02178,-1.982,272,-0.0173,-1.402
+5-minute break,0.25,1x,calm pre-market,393,-0.0071,-0.738,308,-0.01696,-1.567
+5-minute break,0.25,2x,none,653,-0.00583,-0.531,516,-0.00553,-0.454
+5-minute break,0.25,2x,with the 4-hour bias,314,-0.00099,-0.061,256,-0.00393,-0.218
+5-minute break,0.25,2x,overnight low taken,471,0.00118,0.092,337,2e-05,0.001
+5-minute break,0.25,2x,opened above yesterday's close,324,-0.01954,-1.245,288,-0.01682,-0.984
+5-minute break,0.25,2x,opened below yesterday's close,329,0.00766,0.499,227,0.00989,0.575
+5-minute break,0.25,2x,yesterday closed up,334,-0.03306,-2.311,272,0.00083,0.049
+5-minute break,0.25,2x,calm pre-market,393,0.00493,0.365,308,-0.00822,-0.554
+5-minute break,0.25,16:00,none,653,-0.02199,-1.518,516,0.00067,0.04
+5-minute break,0.25,16:00,with the 4-hour bias,314,-0.009,-0.373,256,0.00201,0.086
+5-minute break,0.25,16:00,overnight low taken,471,-0.02725,-1.9,337,0.00242,0.119
+5-minute break,0.25,16:00,opened above yesterday's close,324,-0.02194,-0.946,288,0.00089,0.039
+5-minute break,0.25,16:00,opened below yesterday's close,329,-0.02205,-1.258,227,0.00151,0.062
+5-minute break,0.25,16:00,yesterday closed up,334,-0.05693,-3.39,272,-0.00531,-0.243
+5-minute break,0.25,16:00,calm pre-market,393,-0.00577,-0.344,308,-0.00166,-0.083
+VWAP,0.08,1x,none,867,-0.02246,-4.487,657,0.0021,0.367
+VWAP,0.08,1x,with the 4-hour bias,401,-0.02494,-3.35,342,0.00663,0.84
+VWAP,0.08,1x,overnight low taken,304,-0.02188,-2.292,222,-0.0021,-0.198
+VWAP,0.08,1x,opened above yesterday's close,424,-0.02987,-4.147,342,0.00069,0.087
+VWAP,0.08,1x,opened below yesterday's close,443,-0.01537,-2.211,313,0.0045,0.542
+VWAP,0.08,1x,yesterday closed up,422,-0.02531,-3.642,391,0.00575,0.791
+VWAP,0.08,1x,calm pre-market,526,-0.02614,-4.379,397,-0.00326,-0.472
+VWAP,0.08,2x,none,867,-0.02412,-3.542,657,0.00883,1.047
+VWAP,0.08,2x,with the 4-hour bias,401,-0.02858,-2.832,342,0.01656,1.402
+VWAP,0.08,2x,overnight low taken,304,-0.02135,-1.65,222,0.02181,1.37
+VWAP,0.08,2x,opened above yesterday's close,424,-0.03417,-3.537,342,0.00071,0.062
+VWAP,0.08,2x,opened below yesterday's close,443,-0.01451,-1.513,313,0.01861,1.497
+VWAP,0.08,2x,yesterday closed up,422,-0.03282,-3.583,391,0.0079,0.739
+VWAP,0.08,2x,calm pre-market,526,-0.02521,-3.147,397,-0.00428,-0.435
+VWAP,0.08,16:00,none,867,-0.02522,-2.19,657,0.02315,1.506
+VWAP,0.08,16:00,with the 4-hour bias,401,-0.02475,-1.568,342,0.03746,1.701
+VWAP,0.08,16:00,overnight low taken,304,-0.02477,-1.18,222,0.05011,1.757
+VWAP,0.08,16:00,opened above yesterday's close,424,-0.03078,-2.017,342,0.01143,0.591
+VWAP,0.08,16:00,opened below yesterday's close,443,-0.01989,-1.158,313,0.03697,1.516
+VWAP,0.08,16:00,yesterday closed up,422,-0.05057,-3.762,391,0.01003,0.512
+VWAP,0.08,16:00,calm pre-market,526,-0.02069,-1.577,397,0.00188,0.111
+VWAP,0.15,1x,none,778,-0.00226,-0.333,598,0.00513,0.686
+VWAP,0.15,1x,with the 4-hour bias,388,-0.00453,-0.473,314,0.00304,0.297
+VWAP,0.15,1x,overnight low taken,394,0.00078,0.079,268,0.015,1.312
+VWAP,0.15,1x,opened above yesterday's close,395,-0.01402,-1.444,339,-0.00081,-0.08
+VWAP,0.15,1x,opened below yesterday's close,383,0.00987,1.046,257,0.01405,1.264
+VWAP,0.15,1x,yesterday closed up,391,-0.00936,-0.989,329,0.0043,0.441
+VWAP,0.15,1x,calm pre-market,463,-0.00668,-0.805,350,-0.00569,-0.613
+VWAP,0.15,2x,none,778,-0.00452,-0.485,598,0.01107,1.024
+VWAP,0.15,2x,with the 4-hour bias,388,-0.00695,-0.53,314,0.01305,0.887
+VWAP,0.15,2x,overnight low taken,394,-0.00573,-0.426,268,0.03447,2.03
+VWAP,0.15,2x,opened above yesterday's close,395,-0.01364,-1.032,339,0.00452,0.314
+VWAP,0.15,2x,opened below yesterday's close,383,0.00489,0.372,257,0.02083,1.263
+VWAP,0.15,2x,yesterday closed up,391,-0.02376,-1.906,329,0.00532,0.381
+VWAP,0.15,2x,calm pre-market,463,-0.0117,-1.052,350,-0.00897,-0.699
+VWAP,0.15,16:00,none,778,0.00358,0.247,598,0.02703,1.548
+VWAP,0.15,16:00,with the 4-hour bias,388,0.00589,0.299,314,0.03281,1.367
+VWAP,0.15,16:00,overnight low taken,394,-0.00213,-0.108,268,0.06705,2.443
+VWAP,0.15,16:00,opened above yesterday's close,395,0.00269,0.132,339,-0.00167,-0.084
+VWAP,0.15,16:00,opened below yesterday's close,383,0.0045,0.218,257,0.06614,2.138
+VWAP,0.15,16:00,yesterday closed up,391,-0.02886,-1.623,329,0.01242,0.546
+VWAP,0.15,16:00,calm pre-market,463,-0.00404,-0.246,350,0.00209,0.109
+VWAP,0.25,1x,none,505,-0.00762,-0.753,399,-0.00179,-0.161
+VWAP,0.25,1x,with the 4-hour bias,258,-0.01274,-0.899,206,-0.00445,-0.291
+VWAP,0.25,1x,overnight low taken,316,-0.00225,-0.176,217,0.01391,0.902
+VWAP,0.25,1x,opened above yesterday's close,255,-0.01725,-1.19,232,-0.01008,-0.687
+VWAP,0.25,1x,opened below yesterday's close,250,0.0022,0.155,167,0.00972,0.565
+VWAP,0.25,1x,yesterday closed up,260,-0.01203,-0.862,217,0.01069,0.721
+VWAP,0.25,1x,calm pre-market,278,-0.00409,-0.314,220,-0.00667,-0.469
+VWAP,0.25,2x,none,505,-0.01524,-1.128,399,0.01597,1.018
+VWAP,0.25,2x,with the 4-hour bias,258,-0.01666,-0.887,206,0.01007,0.471
+VWAP,0.25,2x,overnight low taken,316,-0.0131,-0.77,217,0.03787,1.71
+VWAP,0.25,2x,opened above yesterday's close,255,-0.02419,-1.264,232,0.00503,0.247
+VWAP,0.25,2x,opened below yesterday's close,250,-0.00611,-0.32,167,0.03117,1.266
+VWAP,0.25,2x,yesterday closed up,260,-0.03823,-2.152,217,0.0168,0.81
+VWAP,0.25,2x,calm pre-market,278,-0.01717,-0.989,220,-0.01001,-0.53
+VWAP,0.25,16:00,none,505,-0.01843,-0.966,399,0.02625,1.159
+VWAP,0.25,16:00,with the 4-hour bias,258,-0.01287,-0.436,206,0.03175,0.988
+VWAP,0.25,16:00,overnight low taken,316,-0.02392,-1.163,217,0.05306,1.712
+VWAP,0.25,16:00,opened above yesterday's close,255,-0.0107,-0.352,232,0.01702,0.607
+VWAP,0.25,16:00,opened below yesterday's close,250,-0.02632,-1.148,167,0.03908,1.037
+VWAP,0.25,16:00,yesterday closed up,260,-0.05341,-2.394,217,0.0215,0.694
+VWAP,0.25,16:00,calm pre-market,278,-0.01634,-0.764,220,-0.00555,-0.215
+10 minutes no new low,0.08,1x,none,781,-0.01386,-2.008,575,-0.00754,-0.926
+10 minutes no new low,0.08,1x,with the 4-hour bias,363,-0.01129,-1.108,304,-0.00627,-0.548
+10 minutes no new low,0.08,1x,overnight low taken,393,-0.00904,-0.93,251,0.00207,0.172
+10 minutes no new low,0.08,1x,opened above yesterday's close,376,-0.01728,-1.687,307,-0.02242,-1.954
+10 minutes no new low,0.08,1x,opened below yesterday's close,405,-0.01069,-1.146,266,0.01049,0.91
+10 minutes no new low,0.08,1x,yesterday closed up,391,-0.02649,-2.745,353,-0.0027,-0.257
+10 minutes no new low,0.08,1x,calm pre-market,494,-0.01281,-1.537,358,-0.01068,-1.108
+10 minutes no new low,0.08,2x,none,781,-0.02097,-2.309,575,-0.0041,-0.367
+10 minutes no new low,0.08,2x,with the 4-hour bias,363,-0.00934,-0.678,304,-0.00364,-0.232
+10 minutes no new low,0.08,2x,overnight low taken,393,-0.00514,-0.387,251,0.00694,0.408
+10 minutes no new low,0.08,2x,opened above yesterday's close,376,-0.02822,-2.123,307,-0.02474,-1.608
+10 minutes no new low,0.08,2x,opened below yesterday's close,405,-0.01425,-1.145,266,0.02061,1.265
+10 minutes no new low,0.08,2x,yesterday closed up,391,-0.04231,-3.498,353,0.00187,0.129
+10 minutes no new low,0.08,2x,calm pre-market,494,-0.02078,-1.925,358,-0.00477,-0.362
+10 minutes no new low,0.08,16:00,none,781,-0.03189,-2.57,575,0.01088,0.663
+10 minutes no new low,0.08,16:00,with the 4-hour bias,363,-0.02659,-1.464,304,0.00517,0.243
+10 minutes no new low,0.08,16:00,overnight low taken,393,-0.02252,-1.28,251,0.04004,1.448
+10 minutes no new low,0.08,16:00,opened above yesterday's close,376,-0.04529,-2.684,307,-0.0222,-1.109
+10 minutes no new low,0.08,16:00,opened below yesterday's close,405,-0.01944,-1.075,266,0.05006,1.874
+10 minutes no new low,0.08,16:00,yesterday closed up,391,-0.05682,-3.716,353,-0.00261,-0.135
+10 minutes no new low,0.08,16:00,calm pre-market,494,-0.02955,-2.103,358,-0.00444,-0.245
+10 minutes no new low,0.15,1x,none,776,-0.0094,-1.378,590,-0.01067,-1.338
+10 minutes no new low,0.15,1x,with the 4-hour bias,381,-0.00391,-0.401,310,-0.01022,-0.913
+10 minutes no new low,0.15,1x,overnight low taken,471,-0.00406,-0.47,307,-0.00344,-0.321
+10 minutes no new low,0.15,1x,opened above yesterday's close,379,-0.01275,-1.27,334,-0.01701,-1.545
+10 minutes no new low,0.15,1x,opened below yesterday's close,397,-0.0062,-0.668,254,-0.00144,-0.125
+10 minutes no new low,0.15,1x,yesterday closed up,404,-0.01896,-2.064,331,-0.00358,-0.333
+10 minutes no new low,0.15,1x,calm pre-market,479,-0.00895,-1.074,370,-0.01662,-1.743
+10 minutes no new low,0.15,2x,none,776,-0.00915,-0.993,590,-0.00408,-0.373
+10 minutes no new low,0.15,2x,with the 4-hour bias,381,0.00112,0.082,310,-0.00633,-0.413
+10 minutes no new low,0.15,2x,overnight low taken,471,0.00257,0.215,307,0.01362,0.895
+10 minutes no new low,0.15,2x,opened above yesterday's close,379,-0.01887,-1.419,334,-0.01633,-1.1
+10 minutes no new low,0.15,2x,opened below yesterday's close,397,0.00013,0.01,254,0.01298,0.801
+10 minutes no new low,0.15,2x,yesterday closed up,404,-0.03165,-2.669,331,-0.0021,-0.141
+10 minutes no new low,0.15,2x,calm pre-market,479,-0.00644,-0.572,370,-0.00927,-0.716
+10 minutes no new low,0.15,16:00,none,776,-0.01478,-1.137,590,0.00205,0.131
+10 minutes no new low,0.15,16:00,with the 4-hour bias,381,-0.0086,-0.458,310,-0.00434,-0.213
+10 minutes no new low,0.15,16:00,overnight low taken,471,-0.01304,-0.822,307,0.04106,1.717
+10 minutes no new low,0.15,16:00,opened above yesterday's close,379,-0.025,-1.363,334,-0.02202,-1.164
+10 minutes no new low,0.15,16:00,opened below yesterday's close,397,-0.00502,-0.273,254,0.03467,1.307
+10 minutes no new low,0.15,16:00,yesterday closed up,404,-0.03187,-1.939,331,-0.01222,-0.632
+10 minutes no new low,0.15,16:00,calm pre-market,479,-0.01132,-0.747,370,-0.00818,-0.466
+10 minutes no new low,0.25,1x,none,658,-0.01772,-2.367,499,-0.00877,-1.014
+10 minutes no new low,0.25,1x,with the 4-hour bias,313,-0.00661,-0.598,260,-0.00834,-0.691
+10 minutes no new low,0.25,1x,overnight low taken,461,-0.01092,-1.208,302,-0.00781,-0.715
+10 minutes no new low,0.25,1x,opened above yesterday's close,327,-0.01313,-1.211,285,-0.01409,-1.191
+10 minutes no new low,0.25,1x,opened below yesterday's close,331,-0.02226,-2.151,213,-0.00239,-0.189
+10 minutes no new low,0.25,1x,yesterday closed up,338,-0.02661,-2.585,270,0.00429,0.364
+10 minutes no new low,0.25,1x,calm pre-market,389,-0.00928,-1.011,294,-0.01308,-1.23
+10 minutes no new low,0.25,2x,none,658,-0.0169,-1.677,499,-0.01222,-1.037
+10 minutes no new low,0.25,2x,with the 4-hour bias,313,-0.00424,-0.279,260,-0.0169,-1.034
+10 minutes no new low,0.25,2x,overnight low taken,461,-0.00478,-0.387,302,-0.00575,-0.379
+10 minutes no new low,0.25,2x,opened above yesterday's close,327,-0.0195,-1.341,285,-0.01944,-1.224
+10 minutes no new low,0.25,2x,opened below yesterday's close,331,-0.01433,-1.024,213,-0.00188,-0.107
+10 minutes no new low,0.25,2x,yesterday closed up,338,-0.04119,-3.148,270,-0.00225,-0.136
+10 minutes no new low,0.25,2x,calm pre-market,389,-0.00718,-0.568,294,-0.01983,-1.396
+10 minutes no new low,0.25,16:00,none,658,-0.03117,-2.461,499,0.00053,0.031
+10 minutes no new low,0.25,16:00,with the 4-hour bias,313,-0.02963,-1.532,260,-0.00999,-0.45
+10 minutes no new low,0.25,16:00,overnight low taken,461,-0.0241,-1.673,302,0.01734,0.753
+10 minutes no new low,0.25,16:00,opened above yesterday's close,327,-0.02989,-1.561,285,-0.00597,-0.266
+10 minutes no new low,0.25,16:00,opened below yesterday's close,331,-0.03243,-1.948,213,0.00998,0.372
+10 minutes no new low,0.25,16:00,yesterday closed up,338,-0.04835,-2.874,270,-0.00193,-0.085
+10 minutes no new low,0.25,16:00,calm pre-market,389,-0.01191,-0.727,294,-0.01367,-0.679
+20 minutes no new low,0.08,1x,none,680,-0.01572,-2.055,484,-0.01438,-1.537
+20 minutes no new low,0.08,1x,with the 4-hour bias,312,-0.00747,-0.634,258,0.00245,0.185
+20 minutes no new low,0.08,1x,overnight low taken,373,-0.01723,-1.709,229,-0.01578,-1.212
+20 minutes no new low,0.08,1x,opened above yesterday's close,327,-0.01942,-1.732,262,-0.0219,-1.679
+20 minutes no new low,0.08,1x,opened below yesterday's close,353,-0.01229,-1.175,220,-0.00457,-0.338
+20 minutes no new low,0.08,1x,yesterday closed up,338,-0.02796,-2.624,300,-0.00681,-0.56
+20 minutes no new low,0.08,1x,calm pre-market,435,-0.01339,-1.426,313,-0.01831,-1.594
+20 minutes no new low,0.08,2x,none,680,-0.0067,-0.657,484,-0.01388,-1.109
+20 minutes no new low,0.08,2x,with the 4-hour bias,312,6e-05,0.003,258,-0.00116,-0.064
+20 minutes no new low,0.08,2x,overnight low taken,373,-0.00358,-0.26,229,-0.01708,-0.97
+20 minutes no new low,0.08,2x,opened above yesterday's close,327,-0.02104,-1.458,262,-0.01856,-1.068
+20 minutes no new low,0.08,2x,opened below yesterday's close,353,0.00658,0.458,220,-0.00747,-0.41
+20 minutes no new low,0.08,2x,yesterday closed up,338,-0.0188,-1.345,300,-0.00746,-0.459
+20 minutes no new low,0.08,2x,calm pre-market,435,0.00124,0.098,313,-0.0201,-1.331
+20 minutes no new low,0.08,16:00,none,680,-0.01632,-1.241,484,0.00266,0.157
+20 minutes no new low,0.08,16:00,with the 4-hour bias,312,-0.01263,-0.677,258,0.02277,0.996
+20 minutes no new low,0.08,16:00,overnight low taken,373,-0.02045,-1.16,229,0.00341,0.137
+20 minutes no new low,0.08,16:00,opened above yesterday's close,327,-0.03337,-1.995,262,-0.00337,-0.153
+20 minutes no new low,0.08,16:00,opened below yesterday's close,353,-0.00053,-0.026,220,0.01085,0.411
+20 minutes no new low,0.08,16:00,yesterday closed up,338,-0.03416,-2.16,300,0.00074,0.036
+20 minutes no new low,0.08,16:00,calm pre-market,435,-0.01603,-1.065,313,-0.00859,-0.43
+20 minutes no new low,0.15,1x,none,663,-0.00942,-1.246,479,-0.01503,-1.658
+20 minutes no new low,0.15,1x,with the 4-hour bias,320,-0.01079,-0.95,255,0.00086,0.066
+20 minutes no new low,0.15,1x,overnight low taken,420,-0.00506,-0.534,267,-0.00598,-0.513
+20 minutes no new low,0.15,1x,opened above yesterday's close,323,-0.01392,-1.279,271,-0.01954,-1.551
+20 minutes no new low,0.15,1x,opened below yesterday's close,340,-0.00514,-0.489,206,-0.0082,-0.629
+20 minutes no new low,0.15,1x,yesterday closed up,346,-0.01354,-1.314,273,-0.00736,-0.604
+20 minutes no new low,0.15,1x,calm pre-market,424,-0.00889,-0.967,301,-0.01747,-1.526
+20 minutes no new low,0.15,2x,none,663,-0.00124,-0.122,479,-0.015,-1.247
+20 minutes no new low,0.15,2x,with the 4-hour bias,320,-0.00703,-0.465,255,-0.00162,-0.093
+20 minutes no new low,0.15,2x,overnight low taken,420,0.01081,0.826,267,-0.01138,-0.727
+20 minutes no new low,0.15,2x,opened above yesterday's close,323,-0.01666,-1.191,271,-0.01619,-0.972
+20 minutes no new low,0.15,2x,opened below yesterday's close,340,0.01342,0.921,206,-0.01253,-0.72
+20 minutes no new low,0.15,2x,yesterday closed up,346,-0.00296,-0.217,273,-0.00359,-0.221
+20 minutes no new low,0.15,2x,calm pre-market,424,0.00463,0.376,301,-0.02201,-1.48
+20 minutes no new low,0.15,16:00,none,663,-0.01529,-1.189,479,0.00496,0.293
+20 minutes no new low,0.15,16:00,with the 4-hour bias,320,-0.02236,-1.287,255,0.02801,1.212
+20 minutes no new low,0.15,16:00,overnight low taken,420,-0.01269,-0.772,267,0.02016,0.879
+20 minutes no new low,0.15,16:00,opened above yesterday's close,323,-0.0257,-1.498,271,0.00139,0.064
+20 minutes no new low,0.15,16:00,opened below yesterday's close,340,-0.0054,-0.283,206,0.01075,0.399
+20 minutes no new low,0.15,16:00,yesterday closed up,346,-0.02232,-1.412,273,0.01415,0.64
+20 minutes no new low,0.15,16:00,calm pre-market,424,-0.01286,-0.873,301,-0.00857,-0.428
+20 minutes no new low,0.25,1x,none,546,-0.01601,-1.929,398,-0.01489,-1.485
+20 minutes no new low,0.25,1x,with the 4-hour bias,260,-0.01367,-1.096,203,-0.00191,-0.131
+20 minutes no new low,0.25,1x,overnight low taken,402,-0.00884,-0.908,248,-0.00715,-0.582
+20 minutes no new low,0.25,1x,opened above yesterday's close,268,-0.01593,-1.314,229,-0.02539,-1.805
+20 minutes no new low,0.25,1x,opened below yesterday's close,278,-0.01609,-1.413,168,0.00079,0.057
+20 minutes no new low,0.25,1x,yesterday closed up,287,-0.02155,-1.89,221,-0.00665,-0.487
+20 minutes no new low,0.25,1x,calm pre-market,337,-0.01816,-1.753,228,-0.00801,-0.603
+20 minutes no new low,0.25,2x,none,546,-0.01163,-1.062,398,-0.01757,-1.314
+20 minutes no new low,0.25,2x,with the 4-hour bias,260,-0.02021,-1.25,203,0.00089,0.044
+20 minutes no new low,0.25,2x,overnight low taken,402,0.00064,0.049,248,-0.01831,-1.118
+20 minutes no new low,0.25,2x,opened above yesterday's close,268,-0.02199,-1.433,229,-0.01257,-0.659
+20 minutes no new low,0.25,2x,opened below yesterday's close,278,-0.00164,-0.105,168,-0.02304,-1.273
+20 minutes no new low,0.25,2x,yesterday closed up,287,-0.01691,-1.143,221,-0.00035,-0.019
+20 minutes no new low,0.25,2x,calm pre-market,337,-0.00732,-0.536,228,-0.01277,-0.714
+20 minutes no new low,0.25,16:00,none,546,-0.03277,-2.604,398,0.00878,0.461
+20 minutes no new low,0.25,16:00,with the 4-hour bias,260,-0.05059,-2.911,203,0.02536,1.008
+20 minutes no new low,0.25,16:00,overnight low taken,402,-0.0238,-1.612,248,0.0239,0.96
+20 minutes no new low,0.25,16:00,opened above yesterday's close,268,-0.04013,-2.265,229,0.00435,0.179
+20 minutes no new low,0.25,16:00,opened below yesterday's close,278,-0.02568,-1.436,168,0.01632,0.534
+20 minutes no new low,0.25,16:00,yesterday closed up,287,-0.04497,-2.852,221,0.02548,0.994
+20 minutes no new low,0.25,16:00,calm pre-market,337,-0.02262,-1.397,228,-0.00157,-0.068
+volume,0.08,1x,none,227,-0.02083,-2.108,89,-0.01969,-1.267
+volume,0.08,1x,with the 4-hour bias,99,-0.01273,-0.81,51,-0.01403,-0.668
+volume,0.08,1x,overnight low taken,159,-0.02639,-2.203,64,-0.01505,-0.777
+volume,0.08,1x,opened above yesterday's close,114,-0.01703,-1.218,49,-0.01634,-0.789
+volume,0.08,1x,opened below yesterday's close,113,-0.02467,-1.76,39,-0.02784,-1.159
+volume,0.08,1x,yesterday closed up,108,-0.01096,-0.735,48,-0.01755,-0.802
+volume,0.08,1x,calm pre-market,141,-0.02083,-1.637,64,-0.00517,-0.302
+volume,0.08,2x,none,227,-0.02404,-1.819,89,-0.00796,-0.361
+volume,0.08,2x,with the 4-hour bias,99,-0.00714,-0.335,51,0.01237,0.414
+volume,0.08,2x,overnight low taken,159,-0.03194,-2.029,64,-0.00677,-0.247
+volume,0.08,2x,opened above yesterday's close,114,-0.00794,-0.41,49,0.00249,0.085
+volume,0.08,2x,opened below yesterday's close,113,-0.04027,-2.247,39,-0.01764,-0.509
+volume,0.08,2x,yesterday closed up,108,-0.02249,-1.137,48,-0.01264,-0.412
+volume,0.08,2x,calm pre-market,141,-0.03564,-2.185,64,0.00276,0.112
+volume,0.08,16:00,none,227,-0.0033,-0.155,89,-0.02286,-0.786
+volume,0.08,16:00,with the 4-hour bias,99,-0.00635,-0.213,51,0.0202,0.464
+volume,0.08,16:00,overnight low taken,159,-0.00854,-0.345,64,-0.03541,-1.027
+volume,0.08,16:00,opened above yesterday's close,114,0.01511,0.469,49,0.02342,0.505
+volume,0.08,16:00,opened below yesterday's close,113,-0.02187,-0.787,39,-0.07796,-2.614
+volume,0.08,16:00,yesterday closed up,108,-0.01128,-0.369,48,-0.04014,-1.05
+volume,0.08,16:00,calm pre-market,141,-0.01286,-0.509,64,0.02185,0.576
+volume,0.15,1x,none,248,-0.01836,-1.929,102,-0.03135,-2.015
+volume,0.15,1x,with the 4-hour bias,113,-0.00339,-0.23,58,-0.03652,-1.768
+volume,0.15,1x,overnight low taken,182,-0.02722,-2.412,80,-0.02514,-1.385
+volume,0.15,1x,opened above yesterday's close,128,-0.01744,-1.34,55,-0.03359,-1.627
+volume,0.15,1x,opened below yesterday's close,120,-0.01934,-1.382,46,-0.03225,-1.34
+volume,0.15,1x,yesterday closed up,124,-0.01048,-0.771,58,-0.03842,-1.845
+volume,0.15,1x,calm pre-market,159,-0.02361,-1.978,73,-0.02409,-1.413
+volume,0.15,2x,none,248,-0.01438,-1.111,102,-0.01834,-0.857
+volume,0.15,2x,with the 4-hour bias,113,0.00738,0.359,58,-0.00979,-0.34
+volume,0.15,2x,overnight low taken,182,-0.02709,-1.812,80,-0.01141,-0.458
+volume,0.15,2x,opened above yesterday's close,128,0.00214,0.116,55,-0.02098,-0.741
+volume,0.15,2x,opened below yesterday's close,120,-0.032,-1.773,46,-0.01249,-0.373
+volume,0.15,2x,yesterday closed up,124,-0.01941,-1.063,58,-0.03522,-1.256
+volume,0.15,2x,calm pre-market,159,-0.01796,-1.124,73,-0.02677,-1.179
+volume,0.15,16:00,none,248,-0.00978,-0.493,102,-0.01722,-0.527
+volume,0.15,16:00,with the 4-hour bias,113,-0.01038,-0.377,58,0.00254,0.056
+volume,0.15,16:00,overnight low taken,182,-0.02187,-1.004,80,-0.00367,-0.092
+volume,0.15,16:00,opened above yesterday's close,128,0.01554,0.513,55,-0.00971,-0.227
+volume,0.15,16:00,opened below yesterday's close,120,-0.03678,-1.466,46,-0.02348,-0.454
+volume,0.15,16:00,yesterday closed up,124,-0.02465,-0.891,58,-0.07176,-2.233
+volume,0.15,16:00,calm pre-market,159,-0.01421,-0.606,73,-0.00446,-0.129
+volume,0.25,1x,none,245,-0.02606,-2.673,102,-0.02915,-1.901
+volume,0.25,1x,with the 4-hour bias,113,-0.02326,-1.535,58,-0.04619,-2.211
+volume,0.25,1x,overnight low taken,195,-0.03489,-3.187,80,-0.02154,-1.193
+volume,0.25,1x,opened above yesterday's close,126,-0.01895,-1.397,54,-0.03495,-1.712
+volume,0.25,1x,opened below yesterday's close,119,-0.03358,-2.391,47,-0.02596,-1.102
+volume,0.25,1x,yesterday closed up,124,-0.01286,-0.93,53,-0.03766,-1.705
+volume,0.25,1x,calm pre-market,153,-0.03416,-2.782,67,-0.03015,-1.675
+volume,0.25,2x,none,245,-0.02277,-1.729,102,-0.03135,-1.518
+volume,0.25,2x,with the 4-hour bias,113,-0.02273,-1.123,58,-0.02926,-1.013
+volume,0.25,2x,overnight low taken,195,-0.0303,-2.054,80,-0.02564,-1.043
+volume,0.25,2x,opened above yesterday's close,126,-0.00986,-0.533,54,-0.03883,-1.469
+volume,0.25,2x,opened below yesterday's close,119,-0.03643,-1.943,47,-0.02039,-0.615
+volume,0.25,2x,yesterday closed up,124,-0.02447,-1.338,53,-0.04141,-1.384
+volume,0.25,2x,calm pre-market,153,-0.02879,-1.763,67,-0.05242,-2.395
+volume,0.25,16:00,none,245,-0.03542,-1.978,102,-0.04558,-1.489
+volume,0.25,16:00,with the 4-hour bias,113,-0.03742,-1.447,58,-0.03536,-0.811
+volume,0.25,16:00,overnight low taken,195,-0.03043,-1.449,80,-0.03523,-0.93
+volume,0.25,16:00,opened above yesterday's close,126,-0.01457,-0.535,54,-0.05825,-1.736
+volume,0.25,16:00,opened below yesterday's close,119,-0.05749,-2.508,47,-0.02897,-0.532
+volume,0.25,16:00,yesterday closed up,124,-0.03648,-1.506,53,-0.09152,-2.789
+volume,0.25,16:00,calm pre-market,153,-0.03551,-1.703,67,-0.06161,-2.233

@@ -1,0 +1,225 @@
+version,entry,exits,days,winners,mean,times,beats,early,late,fixed,size,passed,paid,early_paid,late_paid,coin,wait,rules
+Sweep: inverse gap + gap,now,"under the sweep, 2x",48,0.3958,0.03,0.6909,0.0,0,1.4382,1.5216,1,0.7429,0.4857,0,0.4857,0.0508,19,-y--y--
+Sweep: inverse gap + gap + order block,now,"under the sweep, 2x",45,0.4,0.0283,0.6312,0.0,0,1.2752,1.3562,1,0.75,0.4375,0,0.4375,0.13,18.5,-y--y--
+Sweep: gap + order block + breaker,pullback,"0.12 D, 2x",223,0.3677,0.0052,0.4498,0.0,0,1.1676,1.6247,1,0.5366,0.372,0,0.372,0.0103,74,yy--y--
+Sweep: gap + breaker,pullback,"0.12 D, 2x",223,0.3632,0.0036,0.312,0.0,0,0.8076,1.2636,1,0.5183,0.3537,0,0.3537,0.0055,73.0,yy--y--
+Sweep: structure shift,pullback,"under the sweep, 2x",161,0.4658,0.057,2.7183,100.0,0,9.1759,9.4944,1,0.6447,0.3487,0,0.3487,0.1566,23,yyy-y--
+Sweep: structure shift + gap,pullback,"0.12 D, 2x",218,0.367,0.005,0.4244,0.0,0,1.0886,1.5392,1,0.5031,0.3459,0,0.3459,0.0421,66,yy--y--
+Sweep: structure shift + gap + breaker,pullback,"0.12 D, 2x",218,0.367,0.005,0.4244,0.0,0,1.0886,1.5392,1,0.5031,0.3459,0,0.3459,0.0172,66,yy--y--
+Sweep: inverse gap + gap,now,"under the sweep, to liquidity",42,0.4286,0.0163,0.405,0.0,0,0.6864,0.7673,1,0.6,0.2667,0,0.2667,0.0,20.0,-y--y--
+Sweep: structure shift + gap + order block,pullback,"0.12 D, 2x",217,0.3687,0.0056,0.4754,0.0,0,1.2181,1.666,1,0.519,0.2468,0,0.2468,0.0555,77,yy--y--
+Sweep: order block,now,"under the sweep, to liquidity",363,0.3802,0.0081,0.5851,0.0,0,2.9561,3.6886,1,0.3565,0.2377,0,0.2377,0.0564,35.0,yy--y--
+Sweep: structure shift + breaker,pullback,"under the sweep, 2x",166,0.4398,0.0426,2.0814,100.0,0,7.0662,7.3902,1,0.5605,0.2229,0,0.2229,0.0896,22,yyy-y--
+Sweep: inverse gap + gap + order block,now,"under the sweep, to liquidity",39,0.4359,0.0172,0.4051,0.0,0,0.6691,0.7476,1,0.5185,0.2222,0,0.2222,0.1286,20.0,-y--y--
+Sweep: structure shift,now,"under the sweep, 2x",123,0.3984,0.0156,0.6293,0.0,0,1.914,2.1531,1,0.3983,0.2034,0,0.2034,0.0684,23.0,-y--y--
+Sweep: gap,now,"under the sweep, to liquidity",110,0.4455,0.0287,1.0892,8.3333,0,3.1555,3.3835,1,0.43,0.2,0,0.2,0.0486,18.5,-y--y--
+Sweep: structure shift + order block + breaker,pullback,"under the sweep, 2x",160,0.4313,0.0383,1.8315,83.3333,0,6.1214,6.4319,1,0.4768,0.1987,0,0.1987,0.104,21.0,y---y--
+Sweep: structure shift + order block,now,"under the sweep, 2x",117,0.3932,0.0091,0.3602,0.0,0,1.0604,1.2848,1,0.4018,0.1964,0,0.1964,0.0671,25.5,----y--
+Sweep: structure shift,now,"under the sweep, to liquidity",107,0.4019,-0.0021,-0.0857,0.0,0,-0.2263,-0.0114,1,0.2941,0.1765,0,0.1765,0.0368,28.0,-------
+Sweep: structure shift + breaker,now,"under the sweep, to liquidity",107,0.4019,-0.0021,-0.0857,0.0,0,-0.2263,-0.0114,1,0.2941,0.1765,0,0.1765,0.0053,28.0,-------
+Sweep: structure shift + order block + breaker,now,"under the sweep, 2x",116,0.3879,0.0059,0.234,0.0,0,0.6835,0.9043,1,0.3964,0.1712,0,0.1712,0.136,32,----y--
+Sweep: structure shift + breaker,now,"under the sweep, 2x",122,0.3934,0.0126,0.509,0.0,0,1.5371,1.7726,1,0.3932,0.1624,0,0.1624,0.1275,26,----y--
+Sweep: breaker,pullback,"under the sweep, 2x",177,0.4181,0.0313,1.5919,75.0,0,5.5451,5.8866,1,0.5179,0.1607,0,0.1607,0.1545,22,y---y--
+Sweep: gap + order block,now,"under the sweep, to liquidity",104,0.4327,0.0184,0.6829,0.0,0,1.9095,2.1286,1,0.4043,0.1596,0,0.1596,0.0269,25,----y--
+Sweep: gap,now,your own exits,402,0.2861,-0.0022,-0.3042,0.0,0,-0.8913,-0.0995,1,0.2823,0.1425,0,0.1425,0.0026,38,y-----y
+Sweep: structure shift + gap,pullback,"under the sweep, to liquidity",81,0.3457,0.0008,0.0234,0.0,0,0.0625,0.2121,1,0.4231,0.141,0,0.141,0.0205,32,----y--
+Sweep: structure shift + gap + breaker,pullback,"under the sweep, to liquidity",81,0.3457,0.0008,0.0234,0.0,0,0.0625,0.2121,1,0.4231,0.141,0,0.141,0.0317,32,----y--
+Sweep: gap,now,"0.12 D, 2x",402,0.3383,-0.0061,-0.7158,0.0,0,-2.4439,-1.6307,1,0.3288,0.1402,0,0.1402,0.025,40.0,y-----y
+Sweep: gap + order block,now,your own exits,398,0.2889,-0.0013,-0.1776,0.0,0,-0.5192,0.2681,1,0.337,0.1386,0,0.1386,0.0059,40,y---y-y
+Opening gap: nothing extra,now,"0.12 D, 1.5x",352,0.429,0.0011,0.1422,0.0,0,0.3968,1.1522,2,0.3256,0.1383,0,0.1383,0.1187,22.0,y---y-y
+Sweep: gap + order block,now,"0.12 D, 2x",398,0.3392,-0.0062,-0.7228,0.0,0,-2.4518,-1.6444,1,0.3433,0.1362,0,0.1362,0.0092,39.5,y-----y
+Sweep: breaker,now,"under the sweep, to liquidity",120,0.4083,0.002,0.0832,0.0,0,0.2347,0.4691,1,0.2261,0.1304,0,0.1304,0.0148,20,----y--
+Sweep: structure shift + order block,now,"under the sweep, to liquidity",101,0.396,-0.0104,-0.4209,0.0,0,-1.0461,-0.8455,1,0.3229,0.125,0,0.125,0.0444,33.0,-------
+Sweep: structure shift + order block + breaker,now,"under the sweep, to liquidity",101,0.396,-0.0104,-0.4209,0.0,0,-1.0461,-0.8455,1,0.3229,0.125,0,0.125,0.0106,33.0,-------
+Sweep: order block + breaker,pullback,"under the sweep, 2x",170,0.4118,0.0279,1.3842,58.3333,0,4.7415,5.0684,1,0.4658,0.1242,0,0.1242,0.1046,17.5,y---y--
+Sweep: inverse gap + gap + breaker,now,your own exits,158,0.2975,0.0004,0.0346,0.0,0,0.0645,0.3642,2,0.2621,0.1241,0,0.1241,0.0539,17.0,y---y--
+Sweep: gap + breaker,now,your own exits,317,0.2871,-0.0033,-0.401,0.0,0,-1.0489,-0.4191,2,0.2258,0.1194,0,0.1194,0.0711,19,y------
+Sweep: gap + order block + breaker,now,your own exits,317,0.2934,-0.0015,-0.1791,0.0,0,-0.4713,0.1607,2,0.2742,0.1194,0,0.1194,0.0682,19,y---y--
+Sweep: nothing extra,now,"under the sweep, 2x",575,0.3461,-0.0027,-0.4275,0.0,0,-1.5558,-0.3561,1,0.2007,0.1137,0,0.1137,0.0198,60.0,y------
+Sweep: gap,pullback,"0.12 D, 2x",317,0.3533,-0.0001,-0.0109,0.0,0,-0.0334,0.5964,1,0.2093,0.1096,0,0.1096,0.0017,48,y---y--
+Sweep: inverse gap + gap + order block,now,your own exits,219,0.2603,-0.01,-1.043,0.0,0,-2.199,-1.7872,2,0.198,0.1089,0,0.1089,0.0361,20.5,y-----y
+Sweep: gap,now,"under the sweep, 2x",132,0.4015,0.0188,0.7463,0.0,0,2.4801,2.732,2,0.2308,0.1077,0,0.1077,0.0038,14.0,----y--
+Sweep: gap + order block,now,"under the sweep, 2x",125,0.384,0.0088,0.3432,0.0,0,1.1057,1.3478,1,0.3306,0.1074,0,0.1074,0.0791,15,----y--
+Sweep: inverse gap + gap,now,your own exits,222,0.2568,-0.012,-1.2613,0.0,0,-2.6737,-2.2594,2,0.1902,0.1073,0,0.1073,0.0806,20.5,y-----y
+Opening gap: nothing extra,now,"0.12 D, 2x",352,0.3608,0.0023,0.2514,0.0,0,0.8168,1.5498,2,0.3448,0.1034,0,0.1034,0.0585,17.0,y---y-y
+Sweep: order block,now,"0.12 D, 2x",548,0.3467,-0.0029,-0.398,0.0,0,-1.5954,-0.4757,2,0.2435,0.0959,0,0.0959,0.0635,16.0,y------
+Sweep: order block,now,"under the sweep, 2x",380,0.3579,-0.0038,-0.2949,0.0,0,-1.427,-0.6736,1,0.2342,0.0909,0,0.0909,0.0228,23,y------
+Sweep: breaker,pullback,"under the sweep, to liquidity",159,0.3899,0.011,0.5385,0.0,0,1.7516,2.0653,1,0.3072,0.085,0,0.085,0.0233,40,y---y--
+Sweep: inverse gap + breaker,now,your own exits,189,0.2857,-0.0095,-0.8812,0.0,0,-1.7985,-1.4476,2,0.1337,0.0814,0,0.0814,0.0924,16.5,y------
+Sweep: inverse gap + order block + breaker,now,your own exits,189,0.291,-0.0086,-0.7972,0.0,0,-1.6335,-1.2811,2,0.1279,0.0814,0,0.0814,0.0969,16.5,y------
+Sweep: structure shift + breaker,pullback,"0.12 D, 2x",305,0.318,-0.0133,-1.3872,0.0,0,-4.0614,-3.4556,2,0.2053,0.0795,0,0.0795,0.023,20.0,y-----y
+Opening gap: nothing extra,now,"0.08 D, 2x",352,0.3409,-0.0057,-0.947,0.0,0,-2.0232,-1.2946,2,0.2128,0.0787,0,0.0787,0.0264,42,y-----y
+Opening gap: nothing extra,now,"0.18 D, 2x",352,0.3551,0.0013,0.0954,0.0,0,0.456,1.1921,2,0.245,0.0749,0,0.0749,0.0274,17.0,y---y-y
+Sweep: structure shift,now,"0.12 D, 2x",375,0.3307,-0.0085,-0.9716,0.0,0,-3.184,-2.4107,2,0.3118,0.0726,0,0.0726,0.0496,19,y------
+Sweep: structure shift + breaker,now,"0.12 D, 2x",375,0.328,-0.0095,-1.0836,0.0,0,-3.544,-2.7717,2,0.2876,0.0726,0,0.0726,0.0732,19,y------
+Sweep: structure shift + order block + breaker,pullback,"0.12 D, 2x",299,0.311,-0.0159,-1.6463,0.0,0,-4.7425,-4.1494,2,0.1723,0.0709,0,0.0709,0.0417,18,y-----y
+Sweep: structure shift + order block,now,"0.12 D, 2x",374,0.3316,-0.0084,-0.9569,0.0,0,-3.1314,-2.3609,2,0.2857,0.0701,0,0.0701,0.0451,18.0,y------
+Sweep: structure shift + order block + breaker,now,"0.12 D, 2x",374,0.3289,-0.0093,-1.069,0.0,0,-3.4914,-2.7219,2,0.2615,0.0701,0,0.0701,0.0327,18.0,y------
+Sweep: structure shift + breaker,pullback,"under the sweep, to liquidity",149,0.396,0.0168,0.784,0.0,0,2.4966,2.7925,1,0.2028,0.0699,0,0.0699,0.0149,23.0,----y--
+Sweep: order block + breaker,pullback,"under the sweep, to liquidity",152,0.3816,0.004,0.1936,0.0,0,0.6045,0.9037,1,0.2466,0.0685,0,0.0685,0.0194,39.5,y---y--
+Sweep: gap + breaker,pullback,your own exits,223,0.2601,-0.0049,-0.5259,0.0,0,-1.1033,-0.6709,1,0.0682,0.0682,0,0.0682,0.0,90.5,y------
+Sweep: gap + order block + breaker,pullback,your own exits,223,0.2646,-0.0034,-0.3627,0.0,0,-0.7642,-0.3309,1,0.0682,0.0682,0,0.0682,0.0069,90.5,y------
+Sweep: gap,pullback,"under the sweep, to liquidity",167,0.3413,-0.0004,-0.0186,0.0,0,-0.0668,0.2432,1,0.1656,0.0675,0,0.0675,0.0777,43,y---y--
+Sweep: order block,now,your own exits,548,0.281,-0.0055,-0.8907,0.0,0,-3.0382,-1.9525,2,0.2175,0.0669,0,0.0669,0.0531,22.0,y------
+Sweep: nothing extra,now,your own exits,705,0.2695,-0.01,-1.8412,0.0,0,-7.0793,-5.6455,2,0.1814,0.0643,0,0.0643,0.0622,23,y------
+Sweep: order block + breaker,now,"under the sweep, to liquidity",113,0.4071,-0.0039,-0.1646,0.0,0,-0.44,-0.2209,2,0.1636,0.0636,0,0.0636,0.0414,14,-------
+Sweep: structure shift + inverse gap,now,your own exits,181,0.2818,-0.0114,-1.034,0.0,0,-2.0597,-1.7308,2,0.0926,0.0617,0,0.0617,0.0497,18.5,y------
+Sweep: structure shift + inverse gap + order block,now,your own exits,181,0.2818,-0.0118,-1.0734,0.0,0,-2.1332,-1.8041,2,0.0864,0.0617,0,0.0617,0.0559,18.5,y------
+Sweep: structure shift + inverse gap + breaker,now,your own exits,181,0.2818,-0.0114,-1.034,0.0,0,-2.0597,-1.7308,2,0.0926,0.0617,0,0.0617,0.0445,18.5,y------
+Sweep: inverse gap + order block,now,your own exits,283,0.265,-0.0099,-1.1675,0.0,0,-2.8051,-2.2639,2,0.1382,0.061,0,0.061,0.0274,24,y------
+Sweep: breaker,now,"0.12 D, 2x",389,0.3316,-0.0081,-0.9486,0.0,0,-3.1691,-2.372,2,0.2824,0.057,0,0.057,0.0714,18.0,y-----y
+Sweep: structure shift + order block,pullback,your own exits,210,0.2762,-0.0041,-0.413,0.0,0,-0.8603,-0.4616,2,0.2798,0.057,0,0.057,0.0468,34,y------
+Sweep: order block + breaker,now,"0.12 D, 2x",387,0.3333,-0.0077,-0.896,0.0,0,-2.9876,-2.1943,2,0.2656,0.0495,0,0.0495,0.0483,18,y------
+Sweep: order block,pullback,"0.12 D, 2x",469,0.3326,-0.0081,-1.029,0.0,0,-3.7784,-2.84,2,0.2316,0.0476,0,0.0476,0.0241,16.5,y------
+Sweep: inverse gap,now,your own exits,311,0.2412,-0.0173,-2.1776,0.0,0,-5.3675,-4.7804,2,0.1392,0.0476,0,0.0476,0.0641,27,y------
+Sweep: nothing extra,now,"under the sweep, to liquidity",567,0.2116,-0.0009,-0.0977,0.0,0,-0.4877,0.6237,1,0.1389,0.0463,0,0.0463,0.0207,29,y---y--
+Sweep: structure shift + inverse gap + gap,now,your own exits,152,0.2895,-0.0028,-0.2365,0.0,0,-0.4301,-0.1504,2,0.1985,0.0458,0,0.0458,0.0384,16.5,y------
+Sweep: structure shift + gap,pullback,"under the sweep, 2x",101,0.3366,-0.0126,-0.4663,0.0,0,-1.2689,-1.0899,1,0.25,0.0455,0,0.0455,0.0444,30.0,------y
+Sweep: structure shift + gap + breaker,pullback,"under the sweep, 2x",101,0.3366,-0.0126,-0.4663,0.0,0,-1.2689,-1.0899,1,0.25,0.0455,0,0.0455,0.025,30.0,------y
+Sweep: inverse gap + order block + breaker,now,"0.12 D, 2x",189,0.328,-0.01,-0.8176,0.0,0,-1.8945,-1.5358,2,0.1477,0.0455,0,0.0455,0.0361,23.0,y------
+Sweep: gap + breaker,pullback,"under the sweep, 2x",105,0.3333,-0.0125,-0.4742,0.0,0,-1.3085,-1.1238,1,0.2717,0.0435,0,0.0435,0.0308,44.0,-------
+Sweep: order block,pullback,your own exits,469,0.2601,-0.0098,-1.5031,0.0,0,-4.6192,-3.7146,2,0.2403,0.0433,0,0.0433,0.0247,19.0,y------
+Sweep: order block + breaker,now,your own exits,387,0.2739,-0.0093,-1.2646,0.0,0,-3.6128,-2.8411,1,0.1921,0.0427,0,0.0427,0.0416,66.5,y------
+Sweep: gap,pullback,"under the sweep, 2x",196,0.3214,-0.0182,-1.0028,0.0,0,-3.5701,-3.2198,1,0.1105,0.0421,0,0.0421,0.0809,21.0,y------
+Sweep: inverse gap + gap + breaker,now,"0.12 D, 2x",158,0.3481,-0.0021,-0.1508,0.0,0,-0.3259,-0.0189,2,0.2014,0.0417,0,0.0417,0.0069,14.5,y------
+Sweep: nothing extra,now,"0.12 D, 2x",705,0.3333,-0.0075,-1.1797,0.0,0,-5.3219,-3.8439,2,0.2225,0.0399,0,0.0399,0.0485,24.5,y------
+Opening gap: order block,now,"0.12 D, 1.5x",155,0.4,-0.0074,-0.6243,0.0,0,-1.1488,-0.8405,3,0.1974,0.0395,0,0.0395,0.0442,14.0,y------
+Sweep: structure shift + gap,now,"0.12 D, 2x",309,0.3236,-0.011,-1.1478,0.0,0,-3.4055,-2.7832,2,0.1699,0.0392,0,0.0392,0.0348,14.5,y------
+Sweep: structure shift + gap + order block,now,"0.12 D, 2x",309,0.3269,-0.0099,-1.0238,0.0,0,-3.0455,-2.4221,2,0.1765,0.0392,0,0.0392,0.0496,14.5,y------
+Sweep: structure shift + gap + breaker,now,"0.12 D, 2x",309,0.3236,-0.011,-1.1478,0.0,0,-3.4055,-2.7832,2,0.1699,0.0392,0,0.0392,0.049,14.5,y------
+Opening gap: liquidity ahead,now,"0.18 D, 2x",130,0.3,-0.0234,-1.0777,0.0,0,-3.0441,-2.7707,2,0.2266,0.0391,0,0.0391,0.0077,18,-------
+Sweep: gap + breaker,now,"0.12 D, 2x",317,0.3312,-0.0083,-0.8706,0.0,0,-2.6323,-1.9908,2,0.1879,0.0382,0,0.0382,0.0425,13.0,y------
+Sweep: gap + order block + breaker,now,"0.12 D, 2x",317,0.3344,-0.0072,-0.7497,0.0,0,-2.2723,-1.6298,2,0.1943,0.0382,0,0.0382,0.0465,13.0,y------
+Sweep: inverse gap,now,"0.12 D, 2x",311,0.3087,-0.0166,-1.7654,0.0,0,-5.1717,-4.5613,2,0.1854,0.0364,0,0.0364,0.0524,22,y------
+Sweep: structure shift,pullback,"under the sweep, to liquidity",144,0.4167,0.0228,1.0522,8.3333,0,3.2848,3.5736,1,0.3165,0.036,0,0.036,0.013,31,----y--
+Sweep: gap + breaker,pullback,"under the sweep, to liquidity",85,0.3412,-0.0001,-0.0043,0.0,0,-0.0117,0.1436,2,0.0952,0.0357,0,0.0357,0.0,27,----y--
+Sweep: gap + order block,pullback,"0.12 D, 2x",308,0.3474,-0.0022,-0.2272,0.0,0,-0.6841,-0.0668,2,0.2102,0.0339,0,0.0339,0.0252,18.0,y------
+Sweep: structure shift + gap,now,your own exits,309,0.2816,-0.0053,-0.6408,0.0,0,-1.6475,-1.0359,2,0.1833,0.0333,0,0.0333,0.045,18.0,y------
+Sweep: structure shift + gap + order block,now,your own exits,309,0.2848,-0.0042,-0.5075,0.0,0,-1.3085,-0.6959,2,0.19,0.0333,0,0.0333,0.0432,18.0,y------
+Sweep: structure shift + gap + breaker,now,your own exits,309,0.2816,-0.0053,-0.6408,0.0,0,-1.6475,-1.0359,2,0.1833,0.0333,0,0.0333,0.0263,18.0,y------
+Opening gap: order block,now,"0.18 D, 2x",155,0.3355,-0.01,-0.5004,0.0,0,-1.5518,-1.2503,2,0.1053,0.0329,0,0.0329,0.0132,13,y------
+Sweep: structure shift,now,your own exits,375,0.264,-0.0116,-1.5651,0.0,0,-4.3531,-3.6035,2,0.1644,0.0323,0,0.0323,0.0268,16.5,y------
+Sweep: structure shift + breaker,now,your own exits,375,0.264,-0.0125,-1.6832,0.0,0,-4.6921,-3.9425,2,0.1644,0.0323,0,0.0323,0.0629,16.5,y------
+Sweep: structure shift + inverse gap + order block,now,"0.12 D, 2x",181,0.3204,-0.0128,-1.025,0.0,0,-2.3092,-1.9736,2,0.131,0.0298,0,0.0298,0.0347,21,y------
+Sweep: structure shift + order block,now,your own exits,374,0.2701,-0.0097,-1.3004,0.0,0,-3.6296,-2.8807,2,0.1811,0.0297,0,0.0297,0.0177,19,y------
+Sweep: structure shift + order block + breaker,now,your own exits,374,0.2701,-0.0106,-1.4186,0.0,0,-3.9686,-3.2197,2,0.1811,0.0297,0,0.0297,0.065,19,y------
+Sweep: structure shift + order block + breaker,pullback,"under the sweep, to liquidity",143,0.3846,0.0085,0.3952,0.0,0,1.2084,1.4908,1,0.1898,0.0292,0,0.0292,0.0,21.5,----y--
+Sweep: breaker,now,your own exits,389,0.2674,-0.0115,-1.5645,0.0,0,-4.4582,-3.6847,2,0.1974,0.0286,0,0.0286,0.034,18,y-----y
+Sweep: inverse gap + gap + order block,now,"0.12 D, 2x",219,0.3105,-0.0163,-1.4472,0.0,0,-3.5596,-3.1359,2,0.1244,0.0249,0,0.0249,0.029,15,y-----y
+Sweep: inverse gap + gap,now,"0.12 D, 2x",222,0.3063,-0.0178,-1.598,0.0,0,-3.9423,-3.5161,2,0.1127,0.0245,0,0.0245,0.0488,15,y-----y
+Sweep: structure shift + gap + order block,pullback,"under the sweep, 2x",100,0.33,-0.0175,-0.6525,0.0,0,-1.7462,-1.5679,1,0.1839,0.023,0,0.023,0.015,24.0,-------
+Sweep: gap + order block,pullback,"under the sweep, 2x",186,0.3011,-0.03,-1.6327,0.0,0,-5.5712,-5.2331,1,0.0944,0.0222,0,0.0222,0.0111,19.0,y------
+Sweep: gap + order block + breaker,pullback,"under the sweep, 2x",104,0.3269,-0.0172,-0.6578,0.0,0,-1.7857,-1.6018,1,0.2088,0.022,0,0.022,0.03,38.0,-------
+Sweep: order block + breaker,pullback,your own exits,319,0.2476,-0.0159,-2.0204,0.0,0,-5.0776,-4.465,2,0.1603,0.0192,0,0.0192,0.0459,22.5,y-----y
+Sweep: inverse gap,pullback,your own exits,268,0.2164,-0.0262,-3.1802,0.0,0,-7.0118,-6.5169,3,0.1073,0.0192,0,0.0192,0.0,18,y------
+Sweep: inverse gap + order block,now,"0.12 D, 2x",283,0.318,-0.0138,-1.3932,0.0,0,-3.9093,-3.3522,2,0.0945,0.0182,0,0.0182,0.0521,16,y------
+Sweep: inverse gap,pullback,"under the sweep, to liquidity",178,0.2809,-0.0205,-1.1153,0.0,0,-3.6575,-3.3383,2,0.0455,0.017,0,0.017,0.0057,19,y------
+Sweep: structure shift + order block,pullback,"0.12 D, 2x",210,0.3381,-0.0062,-0.5291,0.0,0,-1.3053,-0.8961,2,0.1846,0.0154,0,0.0154,0.0199,14,y------
+Opening gap: order block,now,"0.12 D, 2x",155,0.3419,-0.0043,-0.313,0.0,0,-0.6688,-0.3689,2,0.1921,0.0132,0,0.0132,0.0383,14.5,y------
+Sweep: structure shift + gap + order block,pullback,"under the sweep, to liquidity",80,0.3375,-0.0063,-0.1933,0.0,0,-0.5043,-0.3555,1,0.4156,0.013,0,0.013,0.0312,41,-------
+Sweep: gap,pullback,your own exits,317,0.265,-0.0065,-0.809,0.0,0,-2.0502,-1.4495,3,0.172,0.0127,0,0.0127,0.0064,22.5,y------
+Sweep: gap + order block + breaker,pullback,"under the sweep, to liquidity",84,0.3333,-0.0069,-0.2188,0.0,0,-0.5785,-0.424,2,0.0602,0.012,0,0.012,0.0118,43,-------
+Sweep: inverse gap,pullback,"0.12 D, 2x",268,0.2799,-0.0277,-2.8218,0.0,0,-7.4205,-6.9077,2,0.1145,0.0115,0,0.0115,0.0189,15,y------
+Sweep: order block,pullback,"under the sweep, 2x",417,0.3309,-0.0127,-1.2648,0.0,0,-5.2847,-4.474,2,0.095,0.01,0,0.01,0.0257,13.0,y------
+Sweep: structure shift + gap + order block,pullback,your own exits,217,0.2719,-0.0012,-0.125,0.0,0,-0.2618,0.1645,2,0.302,0.0099,0,0.0099,0.0342,15.5,y---y--
+Sweep: structure shift + gap,pullback,your own exits,218,0.2706,-0.0018,-0.1832,0.0,0,-0.3842,0.0448,2,0.3054,0.0099,0,0.0099,0.0118,15.5,y---y-y
+Sweep: structure shift + gap + breaker,pullback,your own exits,218,0.2706,-0.0023,-0.2368,0.0,0,-0.4972,-0.0682,2,0.3054,0.0099,0,0.0099,0.0245,15.5,y-----y
+Sweep: order block + breaker,pullback,"0.12 D, 2x",319,0.3072,-0.0172,-1.8519,0.0,0,-5.4926,-4.8625,2,0.1867,0.0095,0,0.0095,0.0453,15,y-----y
+Sweep: breaker,pullback,"0.12 D, 2x",326,0.3129,-0.0152,-1.6391,0.0,0,-4.9404,-4.2965,2,0.2167,0.0093,0,0.0093,0.0431,15,y-----y
+Opening gap: liquidity ahead,now,"0.12 D, 1.5x",130,0.3538,-0.0216,-1.7078,0.0,0,-2.8058,-2.5274,3,0.1719,0.0078,0,0.0078,0.0115,12,-------
+Sweep: inverse gap + order block,pullback,"under the sweep, to liquidity",138,0.2899,-0.0167,-0.7614,0.0,0,-2.3006,-2.0575,2,0.0889,0.0074,0,0.0074,0.0115,17,-------
+Sweep: structure shift + inverse gap + gap,now,"0.12 D, 2x",152,0.3355,-0.0065,-0.4703,0.0,0,-0.9881,-0.7022,2,0.0889,0.0074,0,0.0074,0.0824,12,y------
+Sweep: inverse gap,now,"under the sweep, to liquidity",147,0.3197,-0.0183,-0.9566,0.0,0,-2.6961,-2.4395,2,0.1586,0.0069,0,0.0069,0.0345,18,-------
+Sweep: inverse gap + order block,pullback,"under the sweep, 2x",148,0.3041,-0.0216,-1.1221,0.0,0,-3.1965,-2.929,2,0.1507,0.0068,0,0.0068,0.0134,28,-------
+Sweep: structure shift,pullback,"0.12 D, 2x",317,0.3218,-0.012,-1.2724,0.0,0,-3.8085,-3.173,2,0.1783,0.0064,0,0.0064,0.0397,22.5,y-----y
+Sweep: order block,pullback,"under the sweep, to liquidity",390,0.2769,-0.0108,-0.8781,0.0,0,-4.1985,-3.4607,2,0.0727,0.0052,0,0.0052,0.0103,16.5,y------
+Sweep: breaker,pullback,your own exits,326,0.2485,-0.0157,-2.0149,0.0,0,-5.1254,-4.5005,1,0.0189,0.0,0,0.0,0.0064,0,y-----y
+Sweep: gap + order block,pullback,"under the sweep, to liquidity",159,0.327,-0.0125,-0.58,0.0,0,-1.9864,-1.685,1,0.0903,0.0,0,0.0,0.0196,0,y------
+Sweep: gap + order block,pullback,your own exits,308,0.263,-0.0075,-0.9292,0.0,0,-2.3199,-1.7293,1,0.0044,0.0,0,0.0,0.0,0,y------
+Sweep: structure shift,pullback,your own exits,317,0.2555,-0.0099,-1.2555,0.0,0,-3.1442,-2.528,1,0.0118,0.0,0,0.0,0.0037,0,y-----y
+Sweep: breaker,now,"under the sweep, 2x",136,0.375,0.002,0.0844,0.0,0,0.2658,0.5175,1,0.2137,0.0,0,0.0,0.054,0,----y--
+Sweep: structure shift + breaker,pullback,your own exits,305,0.2492,-0.0152,-1.881,0.0,0,-4.6274,-4.0408,1,0.0203,0.0,0,0.0,0.0,0,y-----y
+Sweep: order block + breaker,now,"under the sweep, 2x",129,0.3721,-0.0034,-0.1452,0.0,0,-0.4428,-0.2067,1,0.25,0.0,0,0.0,0.0961,0,-------
+Sweep: structure shift + order block + breaker,pullback,your own exits,299,0.2475,-0.0157,-1.9342,0.0,0,-4.7015,-4.1261,1,0.0221,0.0,0,0.0,0.0052,0,y-----y
+Sweep: inverse gap + gap,pullback,"0.12 D, 2x",157,0.3057,-0.0173,-1.3057,0.0,0,-2.7191,-2.4343,1,0.0074,0.0,0,0.0,0.0069,0,y------
+Sweep: inverse gap + gap,pullback,your own exits,157,0.2293,-0.0189,-1.723,0.0,0,-2.9671,-2.6959,1,0.0,0.0,0,0.0,0.0,0,y------
+Sweep: inverse gap + order block,pullback,"0.12 D, 2x",230,0.2913,-0.0244,-2.2847,0.0,0,-5.6051,-5.1725,1,0.0275,0.0,0,0.0,0.0467,0,y------
+Sweep: inverse gap + order block,pullback,your own exits,230,0.2304,-0.0208,-2.3074,0.0,0,-4.7937,-4.3758,1,0.0,0.0,0,0.0,0.0281,0,y------
+Sweep: inverse gap + gap + order block,pullback,"0.12 D, 2x",153,0.3072,-0.0168,-1.2468,0.0,0,-2.567,-2.2884,1,0.0152,0.0,0,0.0,0.0,0,y------
+Sweep: inverse gap + gap + order block,pullback,your own exits,153,0.2288,-0.0192,-1.7267,0.0,0,-2.935,-2.6699,1,0.0,0.0,0,0.0,0.0,0,y------
+Sweep: inverse gap,now,"under the sweep, 2x",156,0.3141,-0.023,-1.2192,0.0,0,-3.5872,-3.307,1,0.1343,0.0,0,0.0,0.0387,0,y------
+Sweep: inverse gap,pullback,"under the sweep, 2x",188,0.3032,-0.0216,-1.2969,0.0,0,-4.0584,-3.7094,1,0.1694,0.0,0,0.0,0.0056,0,y------
+Opening gap: liquidity ahead,now,"0.12 D, 2x",130,0.2846,-0.0253,-1.7669,0.0,0,-3.2858,-3.0162,1,0.0182,0.0,0,0.0,0.0,0,-------
+Opening gap: order block + liquidity ahead,now,"0.12 D, 2x",53,0.2264,-0.0464,-2.2201,0.0,0,-2.4574,-2.349,1,0.0,0.0,0,0.0,0.0,0,-------
+Opening gap: order block + liquidity ahead,now,"0.12 D, 1.5x",53,0.283,-0.043,-2.2927,0.0,0,-2.2774,-2.1662,1,0.0,0.0,0,0.0,0.0,0,-------
+Opening gap: order block,now,"0.08 D, 2x",155,0.3032,-0.0146,-1.6426,0.0,0,-2.2688,-1.9743,1,0.0,0.0,0,0.0,0.0,0,y------
+Opening gap: liquidity ahead,now,"0.08 D, 2x",130,0.2462,-0.0287,-3.1483,0.0,0,-3.7258,-3.4607,1,0.0,0.0,0,0.0,0.0,0,-------
+Opening gap: order block + liquidity ahead,now,"0.08 D, 2x",53,0.1698,-0.0471,-3.7725,0.0,0,-2.4974,-2.3927,1,0.0,0.0,0,0.0,0.0,0,-------
+Opening gap: order block + liquidity ahead,now,"0.18 D, 2x",53,0.283,-0.0294,-0.8759,0.0,0,-1.5557,-1.4433,1,0.0,0.0,0,0.0,0.1111,0,-------
+Sweep: structure shift + inverse gap,now,"0.12 D, 2x",181,0.326,-0.0104,-0.8271,0.0,0,-1.8757,-1.5393,1,0.1284,0.0,0,0.0,0.0129,0,y------
+Sweep: structure shift + inverse gap,pullback,"under the sweep, 2x",65,0.3231,-0.018,-0.623,0.0,0,-1.1706,-1.0714,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap,pullback,"under the sweep, to liquidity",60,0.35,0.0016,0.0465,0.0,0,0.0946,0.1867,1,0.0943,0.0,0,0.0,0.1182,0,----y--
+Sweep: structure shift + inverse gap,pullback,"0.12 D, 2x",98,0.2959,-0.0222,-1.3478,0.0,0,-2.1804,-2.0132,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap,pullback,your own exits,98,0.2653,-0.0109,-0.7599,0.0,0,-1.0724,-0.9078,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + order block,pullback,"under the sweep, 2x",176,0.3636,0.0034,0.2021,0.0,0,0.5958,0.9276,1,0.1548,0.0,0,0.0,0.0519,0,y---y--
+Sweep: structure shift + order block,pullback,"under the sweep, to liquidity",162,0.2901,-0.0084,-0.4341,0.0,0,-1.3615,-1.0576,1,0.1,0.0,0,0.0,0.0033,0,y------
+Sweep: inverse gap + gap,pullback,"under the sweep, 2x",88,0.3182,-0.0284,-1.0433,0.0,0,-2.5004,-2.3479,1,0.2125,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + gap,pullback,"under the sweep, to liquidity",78,0.2949,-0.0392,-1.3715,0.0,0,-3.0591,-2.9194,1,0.0,0.0,0,0.0,0.0067,0,-------
+Sweep: inverse gap + breaker,now,"0.12 D, 2x",189,0.3333,-0.0077,-0.6267,0.0,0,-1.4609,-1.1015,1,0.1275,0.0,0,0.0,0.0782,0,y------
+Sweep: inverse gap + breaker,pullback,"under the sweep, 2x",70,0.3,-0.0264,-0.9739,0.0,0,-1.8473,-1.7401,1,0.0,0.0,0,0.0,0.0321,0,-------
+Sweep: inverse gap + breaker,pullback,"under the sweep, to liquidity",65,0.3231,-0.009,-0.2834,0.0,0,-0.5822,-0.4821,1,0.0862,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + breaker,pullback,"0.12 D, 2x",105,0.2857,-0.0259,-1.6412,0.0,0,-2.7208,-2.5354,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + breaker,pullback,your own exits,105,0.2476,-0.0172,-1.2614,0.0,0,-1.8108,-1.6292,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + gap,pullback,"under the sweep, 2x",37,0.3514,-0.0121,-0.2698,0.0,0,-0.4476,-0.389,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + gap,pullback,"under the sweep, to liquidity",29,0.3103,-0.0401,-0.8021,0.0,0,-1.1629,-1.1128,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + gap,pullback,"0.12 D, 2x",93,0.3333,-0.007,-0.398,0.0,0,-0.6538,-0.4849,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + gap,pullback,your own exits,93,0.2473,-0.0046,-0.323,0.0,0,-0.4278,-0.2672,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + order block,pullback,"under the sweep, 2x",62,0.2903,-0.0328,-1.1368,0.0,0,-2.0355,-1.946,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + order block,pullback,"under the sweep, to liquidity",57,0.3158,-0.0173,-0.5141,0.0,0,-0.9837,-0.9014,1,0.0962,0.0,0,0.0,0.0411,0,-------
+Sweep: structure shift + inverse gap + order block,pullback,"0.12 D, 2x",95,0.2842,-0.0265,-1.6023,0.0,0,-2.5192,-2.3608,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + order block,pullback,your own exits,95,0.2526,-0.0146,-1.0164,0.0,0,-1.3902,-1.2344,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + breaker,now,"0.12 D, 2x",181,0.326,-0.0104,-0.8272,0.0,0,-1.8757,-1.5393,1,0.1284,0.0,0,0.0,0.0871,0,y------
+Sweep: structure shift + inverse gap + breaker,pullback,"under the sweep, 2x",65,0.3231,-0.018,-0.623,0.0,0,-1.1706,-1.0714,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + breaker,pullback,"under the sweep, to liquidity",60,0.35,0.0016,0.0465,0.0,0,0.0946,0.1867,1,0.0943,0.0,0,0.0,0.0682,0,----y--
+Sweep: structure shift + inverse gap + breaker,pullback,"0.12 D, 2x",98,0.2959,-0.0222,-1.3478,0.0,0,-2.1804,-2.0132,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + breaker,pullback,your own exits,98,0.2653,-0.0109,-0.7599,0.0,0,-1.0724,-0.9078,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + gap + order block,pullback,"under the sweep, 2x",85,0.3176,-0.0322,-1.1675,0.0,0,-2.7372,-2.587,1,0.1169,0.0,0,0.0,0.0063,0,-------
+Sweep: inverse gap + gap + order block,pullback,"under the sweep, to liquidity",75,0.2933,-0.0422,-1.4389,0.0,0,-3.1639,-3.0266,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + gap + breaker,pullback,"under the sweep, 2x",38,0.3684,-0.006,-0.135,0.0,0,-0.2266,-0.1643,1,0.0,0.0,0,0.0,0.025,0,-------
+Sweep: inverse gap + gap + breaker,pullback,"under the sweep, to liquidity",30,0.3,-0.0437,-0.894,0.0,0,-1.3097,-1.2573,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + gap + breaker,pullback,"0.12 D, 2x",97,0.3402,-0.0047,-0.2687,0.0,0,-0.4533,-0.2714,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + gap + breaker,pullback,your own exits,97,0.2268,-0.0095,-0.6986,0.0,0,-0.9193,-0.7492,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + order block + breaker,pullback,"under the sweep, 2x",67,0.2687,-0.0405,-1.5028,0.0,0,-2.7122,-2.6147,1,0.0,0.0,0,0.0,0.0182,0,-------
+Sweep: inverse gap + order block + breaker,pullback,"under the sweep, to liquidity",62,0.2903,-0.0268,-0.8601,0.0,0,-1.6605,-1.5701,1,0.0877,0.0,0,0.0,0.0182,0,-------
+Sweep: inverse gap + order block + breaker,pullback,"0.12 D, 2x",102,0.2745,-0.03,-1.8973,0.0,0,-3.0596,-2.8831,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + order block + breaker,pullback,your own exits,102,0.2353,-0.0209,-1.5302,0.0,0,-2.1286,-1.9558,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + gap,now,"under the sweep, 2x",56,0.3393,-0.0122,-0.3043,0.0,0,-0.6858,-0.5843,1,0.0417,0.0,0,0.0,0.0382,0,-------
+Sweep: gap + breaker,now,"under the sweep, 2x",61,0.3443,-0.0102,-0.265,0.0,0,-0.6233,-0.5133,1,0.0769,0.0,0,0.0,0.0424,0,-------
+Sweep: structure shift + gap + order block,now,"under the sweep, 2x",56,0.3393,-0.0122,-0.3043,0.0,0,-0.6858,-0.5843,1,0.0417,0.0,0,0.0,0.0959,0,-------
+Sweep: structure shift + gap + breaker,now,"under the sweep, 2x",56,0.3393,-0.0122,-0.3043,0.0,0,-0.6858,-0.5843,1,0.0417,0.0,0,0.0,0.0771,0,-------
+Sweep: gap + order block + breaker,now,"under the sweep, 2x",61,0.3443,-0.0102,-0.265,0.0,0,-0.6233,-0.5133,1,0.0769,0.0,0,0.0,0.0333,0,-------
+Opening gap: gap,now,"0.12 D, 2x",26,0.3462,-0.0031,-0.0918,0.0,0,-0.0819,-0.0273,1,0.0,0.0,0,0.0,0.2,0,-------
+Opening gap: gap + order block,now,"0.12 D, 2x",22,0.3636,0.0033,0.0871,0.0,0,0.0725,0.1151,1,0,0,0,0,0.0,0,----y--
+Opening gap: gap,now,"0.12 D, 1.5x",26,0.3462,-0.0239,-0.8367,0.0,0,-0.6219,-0.5673,1,0.0,0.0,0,0.0,0.0,0,-------
+Opening gap: gap + order block,now,"0.12 D, 1.5x",22,0.3636,-0.0185,-0.5873,0.0,0,-0.4075,-0.3649,1,0,0,0,0,0.1,0,-------
+Opening gap: gap,now,"0.08 D, 2x",26,0.2692,-0.0231,-1.0854,0.0,0,-0.6019,-0.5491,1,0.0,0.0,0,0.0,0.0,0,-------
+Opening gap: gap + order block,now,"0.08 D, 2x",22,0.2727,-0.0222,-0.9482,0.0,0,-0.4875,-0.4467,1,0,0,0,0,0.0,0,-------
+Opening gap: gap,now,"0.18 D, 2x",26,0.3462,-0.0174,-0.3621,0.0,0,-0.4521,-0.3972,1,0.0,0.0,0,0.0,0.1,0,-------
+Opening gap: gap + order block,now,"0.18 D, 2x",22,0.3636,-0.0108,-0.2057,0.0,0,-0.2377,-0.1948,1,0.0,0.0,0,0.0,0.1,0,-------
+Sweep: inverse gap + order block,now,"under the sweep, 2x",107,0.2804,-0.047,-2.0492,0.0,0,-5.0271,-4.8289,1,0.1319,0.0,0,0.0,0.0175,0,-------
+Sweep: inverse gap + order block,now,"under the sweep, to liquidity",98,0.3367,-0.031,-1.3422,0.0,0,-3.0362,-2.8498,1,0.0645,0.0,0,0.0,0.0789,0,-------
+Sweep: structure shift + gap,now,"under the sweep, to liquidity",41,0.3171,-0.034,-0.7913,0.0,0,-1.3922,-1.3126,1,0.0,0.0,0,0.0,0.0333,0,-------
+Sweep: gap + breaker,now,"under the sweep, to liquidity",46,0.3478,-0.021,-0.5181,0.0,0,-0.9673,-0.8783,1,0.0,0.0,0,0.0,0.0625,0,-------
+Sweep: structure shift + gap + order block,now,"under the sweep, to liquidity",41,0.3171,-0.034,-0.7913,0.0,0,-1.3922,-1.3126,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + gap + breaker,now,"under the sweep, to liquidity",41,0.3171,-0.034,-0.7913,0.0,0,-1.3922,-1.3126,1,0.0,0.0,0,0.0,0.0429,0,-------
+Sweep: gap + order block + breaker,now,"under the sweep, to liquidity",46,0.3478,-0.021,-0.5181,0.0,0,-0.9673,-0.8783,1,0.0,0.0,0,0.0,0.0365,0,-------
+Sweep: structure shift + inverse gap,now,"under the sweep, 2x",28,0.3214,-0.0084,-0.1538,0.0,0,-0.2346,-0.1804,1,0.3913,0.0,0,0.0,0.0333,0,-------
+Sweep: structure shift + inverse gap,now,"under the sweep, to liquidity",24,0.4167,0.0121,0.2133,0.0,0,0.2905,0.3404,1,0.5385,0.0,0,0.0,0.05,0,----y--
+Sweep: inverse gap + breaker,now,"under the sweep, 2x",32,0.3125,-0.0152,-0.3064,0.0,0,-0.4872,-0.4301,1,0.1111,0.0,0,0.0,0.0333,0,-------
+Sweep: inverse gap + breaker,now,"under the sweep, to liquidity",28,0.4286,0.0189,0.3691,0.0,0,0.5303,0.5839,1,0.3333,0.0,0,0.0,0.0,0,----y--
+Sweep: structure shift + inverse gap + order block,now,"under the sweep, 2x",24,0.3333,-0.0128,-0.2114,0.0,0,-0.3074,-0.2644,1,0.1333,0.0,0,0.0,0.05,0,-------
+Sweep: structure shift + inverse gap + order block,now,"under the sweep, to liquidity",20,0.35,-0.0375,-0.6725,0.0,0,-0.7501,-0.7114,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: structure shift + inverse gap + breaker,now,"under the sweep, 2x",28,0.3214,-0.0084,-0.1538,0.0,0,-0.2346,-0.1804,1,0.3913,0.0,0,0.0,0.0333,0,-------
+Sweep: structure shift + inverse gap + breaker,now,"under the sweep, to liquidity",24,0.4167,0.0121,0.2133,0.0,0,0.2905,0.3404,1,0.5385,0.0,0,0.0,0.0,0,----y--
+Sweep: inverse gap + order block + breaker,now,"under the sweep, 2x",28,0.3214,-0.02,-0.3684,0.0,0,-0.5599,-0.5141,1,0.0,0.0,0,0.0,0.0,0,-------
+Sweep: inverse gap + order block + breaker,now,"under the sweep, to liquidity",24,0.375,-0.0213,-0.4193,0.0,0,-0.5103,-0.4679,1,0.0,0.0,0,0.0,0.0,0,-------

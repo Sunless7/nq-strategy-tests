@@ -1,0 +1,15 @@
+test,trades,r_per_trade,error,total_r,2016_2019,2020_2022,without_costs,candidate
+Your strategy,210,-0.0161,0.0883,-3.4,0,-0.0161,0.0115,False
+1  Without the 1-hour check,324,-0.0082,0.0721,-2.7,0,-0.0082,0.0195,False
+2  Against the bias,96,-0.0236,0.1262,-2.3,0,-0.0236,0.0036,False
+3  Without key levels,277,-0.0385,0.076,-10.7,0,-0.0385,0.0003,False
+4  Gaps of any size,264,0.0833,0.0818,22.0,0,0.0833,0.1142,False
+5  Only gaps of 20% or more,101,-0.1057,0.1205,-10.7,0,-0.1057,-0.0778,False
+6  Only the 5-minute chart,62,-0.2162,0.1473,-13.4,0,-0.2162,-0.1869,False
+7  Only the 1-minute chart,247,-0.0129,0.0809,-3.2,0,-0.0129,0.0151,False
+"8  No gap, enter at 10:00",509,-0.0497,0.0553,-25.3,0,-0.0497,-0.0222,False
+9  No break-even move,209,-0.0203,0.0974,-4.3,0,-0.0203,0.0065,False
+"10 No target, hold to 15:55",210,-0.0286,0.1312,-6.0,0,-0.0286,0.0024,False
+11 All distances twice as far,195,-0.0229,0.0853,-4.5,0,-0.0229,-0.0087,False
+12 Entries until 10:00,131,0.0668,0.1158,8.8,0,0.0668,0.0937,False
+13 Entries after 10:00,84,-0.1072,0.1318,-9.0,0,-0.1072,-0.0786,False

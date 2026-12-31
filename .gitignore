@@ -1,0 +1,14 @@
+# Prices belong to the people who sell them, so they stay off GitHub
+prices/
+*.dbn
+*.zst
+glbx-*
+# These pages have price charts in them. The program makes them again
+results/*.html
+# Your Databento key
+databento-key.bin
+*.key
+.env
+# Made by the program
+__pycache__/
+*.tmp
