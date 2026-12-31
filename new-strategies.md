@@ -139,6 +139,18 @@ Strategy 19 on 2023 to 27 September 2026: 122 trades, +0.184 D per trade after c
 
 **It did not pass.** It made money, but NQ went from about 11,000 to 31,000 in these years, so buying on random days made money too. The test can't show that the weak close adds enough to that.
 
+How much of the profit was just the market going up? This was calculated later, on 2027-01-01, after a reader asked. It changes no result. The random nights buy at the same time and hold just as long, but on any day. Average per trade in D, after costs:
+
+| | 2016 to 2022 | 2023 to September 2026 |
+|---|---|---|
+| Weak close | +0.23 | +0.18 |
+| Random nights | +0.06 | +0.10 |
+| Difference | +0.17 | +0.08 |
+| Difference divided by the margin of error | 2.5 | 0.8 |
+| Better than random versions | 99.5% | 80% |
+
+So in the newer years more than half of the profit came from the market going up, and the rest is small enough to be luck.
+
 With one MNQ, after costs: 66% winners, +$14,394 in total, worst trade -$2,286, worst drop -$4,776 between closed trades. In the worst case a trade was $4,480 down before it recovered.
 
 The locked years are used up now. A new idea can only be proven on prices that don't exist yet.
