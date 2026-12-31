@@ -2,6 +2,7 @@ import unittest
 from datetime import date
 
 from nq import ideas, paper
+from nq.madeup import random_days
 from tests.test_ideas import path, view
 
 
@@ -91,6 +92,71 @@ class Gap(unittest.TestCase):
         self.assertEqual((trade.way, trade.stopped), (1, False))
         self.assertAlmostEqual(trade.exit - trade.entry, 24)
         self.assertEqual(paper.gap_stays_open(view()), [])
+
+
+class NoTrade(unittest.TestCase):
+    def gap(self, points, close=9980.0):
+        return path(view(name="2026-10-06", last_close=close), points)
+
+    def check(self, v, reason, start, way):
+        found, begin = paper.gap_no(v)
+        self.assertEqual((found, begin), (reason, start))
+        self.assertEqual(paper.gap_stays_open(v), [])
+        row, = paper.no_trades([v], paper.gap_stays_open, paper.gap_no)
+        self.assertEqual((row["no"], row["status"], row["start"], row["way"], row["entry"]), (reason, "none", start, way, v.o[start]))
+        return row
+
+    def test_reasons_of_the_gap(self):
+        self.check(self.gap([(0, 10000), (390, 10000)], 9995.0), paper.SMALL, 6, 1)
+        self.check(self.gap([(0, 10000), (5, 10005), (60, 10000), (390, 10000)]), paper.NO_BREAK, 60, 1)
+        self.check(self.gap([(0, 10000), (3, 9985), (390, 9985)]), paper.BACK, 6, 1)  # Known before 9:36, but no trade before that
+        self.check(self.gap([(0, 10000), (20, 10000), (30, 9980), (390, 9980)]), paper.BACK, 25, 1)  # At 9990 in minute 24
+        self.check(self.gap([(0, 10000), (20, 10000), (30, 10020), (390, 10020)], 10020.0), paper.BACK, 25, -1)  # The mirror
+
+    def test_what_if_uses_the_same_stop_and_target(self):
+        row = self.check(self.gap([(0, 10000), (6, 10000), (60, 10054), (390, 10054)], 9995.0), paper.SMALL, 6, 1)
+        self.assertEqual((row["exit"], row["why"]), (10024, "target"))
+        self.assertAlmostEqual(paper.dollars(paper.open_trades([row])[0]), (24 - 1) * 2)
+
+    def test_no_gap_has_no_what_if(self):
+        row, = paper.no_trades([view(name="2026-10-06")], paper.gap_stays_open, paper.gap_no)
+        self.assertEqual(row["no"], paper.SMALL)
+        self.assertNotIn("entry", row)
+
+    def test_reasons_of_the_opening_range(self):
+        flat = view(name="2026-10-06")
+        past = path(view(name="2026-10-07"), [(0, 10000), (5, 10010), (390, 10010)])
+        past.o[5] = past.l[5] = 9990.0
+        rows = paper.no_trades([flat, past], ideas.orb5, paper.open_no)
+        self.assertEqual([r["no"] for r in rows], [paper.FLAT, paper.PAST])
+        self.assertTrue(all("entry" not in r for r in rows))
+
+    def test_every_day_has_a_trade_or_a_reason(self):
+        views = ideas.views(random_days(400, seed=4), set())
+        for rule, no in ((paper.gap_stays_open, paper.gap_no), (ideas.orb5, paper.open_no)):
+            for v in views:
+                self.assertEqual(bool(rule(v)), no(v)[0] is None, v.name)
+            days = sorted([r["day"] for r in paper.follow_open(views, "2020", rule)] + [r["day"] for r in paper.no_trades(views, rule, no, "2020")])
+            self.assertEqual(days, [v.name for v in views])
+
+    def test_what_if_does_not_use_the_future(self):  # Changing the prices before the entry's end must not move the entry
+        for v in ideas.views(random_days(300, seed=9), set()):
+            reason, start = paper.gap_no(v)
+            if reason in (None, paper.NO_BREAK) or start >= 390:
+                continue
+            later = path(v, [(start, v.o[start] + 500), (390, v.o[start] + 900)])
+            self.assertEqual(paper.gap_no(later), (reason, start))
+
+    def test_days_without_a_verdict(self):
+        seen = [view(name=n) for n in ("2026-11-24", "2026-11-25", "2026-12-01")]
+        self.assertEqual(paper.not_judged(seen, "2026-12-02", "2026-11-23"),
+                         ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02"])
+
+    def test_the_log_is_never_changed(self):
+        v = self.gap([(0, 10000), (390, 10000)], 9995.0)
+        rows = paper.update([], paper.no_trades([v], paper.gap_stays_open, paper.gap_no), "monday")
+        self.assertEqual((rows[0]["added"], rows[0]["live"]), ("monday", False))
+        self.assertEqual(paper.update(rows, [{**rows[0], "no": "other", "exit": 1.0}], "friday"), rows)
 
 
 class Account(unittest.TestCase):

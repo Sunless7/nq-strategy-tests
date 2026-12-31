@@ -122,18 +122,92 @@ def gap_stays_open(v):  # Number 15 of lucid-search.md with stop 0.12 D and targ
     if not found:
         return []
     s, start = (v if found[0].way == 1 else v.flip()), found[0].start
-    stop = 0.12 * v.size
-    return [ideas.trade(s, start, s.o[start] - stop, s.o[start] + 2 * stop)]
+    return [gap_trade(s, start)]
+
+
+def gap_trade(s, start):
+    stop = 0.12 * s.size
+    return ideas.trade(s, start, s.o[start] - stop, s.o[start] + 2 * stop)
 
 
 def follow_open(views, start=START, rule=ideas.orb5):  # A strategy whose result is known on the same day
+    return [{"day": v.name, "status": "closed", **numbers(t)} for v in views if v.name >= start for t in rule(v)]
+
+
+def numbers(t):
+    why = "stop" if t.stopped else "16:00" if t.end == ideas.MINUTES else "target"
+    return {"why": why, "way": t.way, "start": t.start, "entry": t.entry, "end": t.end, "exit": t.exit, "size": round(t.size, 2)}
+
+
+# ---------- Days without a trade, see paper-rules.md. Only information ----------
+
+SMALL, BACK, NO_BREAK = "gap too small", "price came back to the middle of the gap", "no breakout before 10:30"
+FLAT, PAST = "the first candle ended where it started", "price was already past the stop at 9:35"
+
+
+def gap_no(v):  # Why the opening gap doesn't trade, and the first minute in which that is certain. None = it trades
+    s = v if v.o[0] > v.last_close else v.flip()
+    gap, first = s.o[0] - s.last_close, ideas.N["open_range"]
+    if gap < ideas.N["open_gap"] * s.size:
+        return SMALL, first + 1
+    high = max(s.h[:first])
+    for m in range(first + 1, ideas.N["ict_end"]):
+        if min(s.l[:m]) <= s.last_close + gap / 2:
+            return BACK, m
+        if s.c[m - 1] > high:
+            return None, m
+    return NO_BREAK, ideas.N["ict_end"]
+
+
+def open_no(v):  # The same for the opening range. There is no "what if" here
+    if v.c[ideas.N["orb5"] - 1] == v.o[0]:
+        return FLAT, None
+    return (None if ideas.orb5(v) else PAST), None
+
+
+def no_trades(views, rule, no, start=START):  # The other days of follow_open, with the reason and what a trade would have done
     out = []
     for v in views:
-        for t in rule(v) if v.name >= start else []:
-            why = "stop" if t.stopped else "16:00" if t.end == ideas.MINUTES else "target"
-            out.append({"day": v.name, "status": "closed", "why": why, "way": t.way, "start": t.start, "entry": t.entry, "end": t.end,
-                        "exit": t.exit, "size": round(v.size, 2)})
+        if v.name < start or rule(v):
+            continue
+        reason, begin = no(v)
+        row = {"day": v.name, "status": "none", "no": reason}
+        if begin is not None and v.o[0] != v.last_close:
+            row.update(numbers(gap_trade(v if v.o[0] > v.last_close else v.flip(), begin)))
+        out.append(row)
     return out
+
+
+def not_judged(views, last, start=START):  # Days until "last" on which NQ trades, but the program can't say yes or no
+    seen, day, out = {v.name for v in views}, date.fromisoformat(start), []
+    while day.isoformat() <= last:
+        if day.weekday() < 5 and day not in closed(day.year) and day.isoformat() not in seen:
+            out.append(day.isoformat())
+        day += DAY
+    return out
+
+
+def no_summary(rows, unknown, days):  # days: the ones on the trade list
+    out = [f"Days without a trade: {len(rows)}. " + ", ".join(f"{sum(r['no'] == why for r in rows)} times {why}" for why in dict.fromkeys(r["no"] for r in rows)) + "."
+           if rows else "Days without a trade: 0."]
+    done = [r for r in rows if "entry" in r]
+    if done:
+        out.append(f"If it had traded on them anyway: {score(open_trades(done))}")
+        for why in dict.fromkeys(r["no"] for r in done):
+            out.append(f"- {why}: {score(open_trades([r for r in done if r['no'] == why]))}")
+    if unknown:
+        out.append(f"{len(unknown)} days can't be judged: a short day, missing prices, a new contract, or the day after one of them.")
+    both = sorted({r["day"] for r in rows} & set(days))
+    if both:
+        out.append(f"On both lists, because the prices changed later: {', '.join(both)}.")
+    return out
+
+
+def no_table(rows, unknown):
+    table = [(r["day"], [r["day"], r["no"], *(["buy" if r["way"] == 1 else "sell", clock(r["start"]), clock(r["end"]), r["why"],
+                                              f"{dollars(open_trades([r])[0]):+,.0f}"] if "entry" in r else ["-"] * 5)]) for r in rows]
+    table += [(day, [day, "can't be judged", *["-"] * 5]) for day in unknown]
+    return report.table(["Day", "Why no trade", "Would be", "In", "Out", "Why", "Dollars (1 MNQ)"], [row for _, row in sorted(table, reverse=True)])
 
 
 def open_trades(rows):
@@ -218,15 +292,21 @@ def run():
     head = (f"Prices until {(prices.EPOCH + timedelta(seconds=last[0])).date()} {report.clock(last[0])} New York time. Last full day: {full}.")
     print(head)
     page = ""
-    for title, path, rule, limits, before in (
-            ("Opening gap that stays open: trades from 9:36 to 10:29", GAP_LIST, gap_stays_open, GAP,
+    for title, path, rule, no, limits, before in (
+            ("Opening gap that stays open: trades from 9:36 to 10:29", GAP_LIST, gap_stays_open, gap_no, GAP,
              "+0.014 D a trade in 2016 to 2022, but a small loss in 2017, 2018 and 2019."),
-            ("5-minute opening range: trades at 9:35", OPEN_LIST, ideas.orb5, OPENING, "+0.023 D a trade in 2016 to 2022. It did not pass there.")):
+            ("5-minute opening range: trades at 9:35", OPEN_LIST, ideas.orb5, open_no, OPENING, "+0.023 D a trade in 2016 to 2022. It did not pass there.")):
         listed = keep(path, follow_open(views, rule=rule), now)
         trades = open_trades(listed)
         text = open_summary(trades, verdict(trades, views, order, limits), account(trades, views))
         print("\n".join(["", title.upper(), *text]))
         page += open_page(title, listed, trades, text, before)
+        quiet = keep(path.with_name(path.stem + "-no-trade.json"), no_trades(views, rule, no), now)
+        unknown = not_judged(views, full)
+        text = no_summary(quiet, unknown, [t.day for t in trades])
+        print("\n".join(text))
+        page += ("<h3>Days without a trade</h3>" + note(text) + no_table(quiet, unknown)
+                 + "<p class='soft'>Only information. It doesn't change the rules or the result above.</p>")
     if FOLLOW_WEAK_CLOSE:
         found = follow(views)
         skipped = [r for r in found if r["status"] == "skipped"]
@@ -292,10 +372,11 @@ def weak_page(rows, skipped, trades, text):
               "For comparison, the backtest: 2016 to 2022 70% winners and +0.23 D a trade, 2023 to 2026 66% and +0.18 D.</p>")
 
 
-def open_page(title, listed, trades, text, before):
-    def clock(minute):
-        return f"{(570 + minute) // 60}:{(570 + minute) % 60:02}"
+def clock(minute):  # Minutes after 9:30
+    return f"{(570 + minute) // 60}:{(570 + minute) % 60:02}"
 
+
+def open_page(title, listed, trades, text, before):
     table = [[t.day, "buy" if t.way == 1 else "sell", clock(t.start), f"{t.entry:,.2f}", clock(t.end), f"{t.exit:,.2f}", r["why"], f"{dollars(t):+,.0f}",
                  f"{search.results([t])[0][1]:+.2f}", r["added"][:10]] for r, t in reversed(list(zip(listed, trades)))]
     return (f"<h2>{escape(title)}</h2>" + note(text)

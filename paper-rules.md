@@ -105,6 +105,25 @@ Note, added on 2026-12-31: a later search with 228 more versions makes this stra
 
 Added on 2026-12-31: tested once on these years, both came out as "not proven", and neither fits Lucid. The opening gap made almost nothing. See [recent-years.md](recent-years.md). The rules above stay the same.
 
+# Days without a trade
+
+Written on 2027-01-01, **before** the log was run for the first time. The idea came from a reader. The log is only information. It doesn't change the rules above, and it doesn't count for "it works" or "give up".
+
+Every day on which a strategy could trade but didn't is saved with the first reason that applies:
+
+- **Opening gap:** the gap is under 0.1 D, or price came back to the middle of the gap, or there was no breakout before 10:30.
+- **Opening range:** the first candle ended where it started, or price was already past the stop at 9:35.
+
+A saved day is never changed afterwards. Days the program can't judge (short days, missing prices, a new contract, or the day after one of them) are counted, but not saved, because missing prices can still come later.
+
+**What if it had traded anyway?** Only for the opening gap, with one rule for all days:
+
+- Same direction as the gap: buy if NQ opened above yesterday's close, sell if below. No gap at all = nothing to calculate.
+- It enters when the "no" is certain, but never before 9:36, the first minute in which the strategy may trade. So: 9:36 if the gap is too small, the next minute if price came back, 10:30 if there was no breakout. Entering earlier would use something that nobody knew yet.
+- Same stop (0.12 D), target (0.24 D), close at 16:00 and costs.
+
+The skipped days of the opening range have no direction or no valid stop, so there is nothing to calculate.
+
 # The pretend Lucid Flex 25K accounts
 
 - One account for each strategy, started on 28 September 2026 with 1 MNQ and real dollar amounts. The account rules are in [lucid-search.md](lucid-search.md).
