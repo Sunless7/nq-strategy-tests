@@ -16,6 +16,7 @@ I wanted a strategy for the 9:30 New York open that could pass a funded account.
 | 9:30 entries for a Lucid Flex 25K account | 160 | 1, then not proven on newer years | [lucid-search.md](lucid-search.md) |
 | Liquidity sweeps with order block, breaker, gap, structure shift, and the opening gap with confluences | 228 | 0 | [confluence-search.md](confluence-search.md) |
 | "Patty swing" from a video with a 94% win rate | 16 | 0 | [patty-search.md](patty-search.md) |
+| The ICT 2022 model from its video course, with stricter rules | 36 | 0 | [ict-2022.md](ict-2022.md) |
 | Opening range from another video, with wider targets | 2 | only looked at, no rules | [confluence-search.md](confluence-search.md) |
 | First candle after the open, 1:1 | 6 | 0 | [first-candle.md](first-candle.md) |
 | "Manipulation, then distribution": when is it over? | 504 | 0 | [open-study.md](open-study.md) |
@@ -41,7 +42,7 @@ I wanted a strategy for the 9:30 New York open that could pass a funded account.
 
 - **Not advice.** I am not a professional. This shows what failed in my tests, not what you should do.
 - "Failed" means my exact version failed. A trader who sees more than these rules may do better. I can't test that.
-- The table adds up to 960, but 4 versions of the opening gap are in it twice.
+- The table adds up to 996, but 4 versions of the opening gap are in it twice.
 - Everything was done in one long day, on 31 December 2026. The same years were used for many ideas, which makes them less fresh each time.
 - Only NQ, and only 1-minute candles. Ideas that need seconds, order flow or other markets were not tested.
 - I had seen a few of the days before I traded them by hand.
@@ -49,7 +50,7 @@ I wanted a strategy for the 9:30 New York open that could pass a funded account.
 
 ## Everything on the newer years
 
-At the end, every version also ran on 2023 to September 2026, only for the record. The full list, with the good and the bad, is in [results/recent/all.csv](results/recent/all.csv).
+Every version except the 36 of the ICT 2022 model, which were added later, also ran on 2023 to September 2026, only for the record. The full list, with the good and the bad, is in [results/recent/all.csv](results/recent/all.csv).
 
 - 956 versions traded in both periods. 162 of them made a profit on 2016 to 2022, and only 59 of those still did on 2023 to 2026.
 - The best sweep version of the newer years was one of the worst in the years before. That is what luck looks like.
@@ -93,6 +94,7 @@ Needs only Python 3, nothing to install. It can't place orders and never connect
 | `py run.py search` | The 22 known strategies |
 | `py run.py lucid` | The 160 versions for a Lucid account |
 | `py run.py confluence` | Liquidity sweeps with confluences |
+| `py run.py ict` | The ICT 2022 model |
 | `py run.py patty` | The patty swing |
 | `py run.py first` | The first candle |
 | `py run.py open` | The study of the 9:30 open |

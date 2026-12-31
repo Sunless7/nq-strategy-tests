@@ -4,7 +4,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from nq import confluence, fetch, first, lucid, luck, open_study, paper, parts, patty, prices, recent, report, search, settings as S, strategy
+from nq import confluence, fetch, first, ict, lucid, luck, open_study, paper, parts, patty, prices, recent, report, search, settings as S, strategy
 from nq.madeup import random_days
 
 VERSIONS = [(kind, exits) for exits in S.EXITS for kind in S.KINDS]
@@ -104,6 +104,9 @@ def main(arguments):
     elif command == "confluence":
         long_prices(S.PRACTICE)
         confluence.show(*confluence.run(), S.RESULTS / "confluence.csv")
+    elif command == "ict":
+        long_prices(S.PRACTICE)
+        ict.show(ict.run(), S.RESULTS / "ict.csv")
     elif command == "patty":
         long_prices(S.PRACTICE)
         patty.show(*patty.run(), S.RESULTS / "patty.csv")
@@ -168,6 +171,7 @@ def main(arguments):
               "py run.py search             test the 22 strategies of new-strategies.md on 2016 to 2022\n"
               "py run.py lucid              look for a 9:30 strategy that fits a Lucid Flex 25K, see lucid-search.md\n"
               "py run.py confluence         test liquidity sweeps with confluences, see confluence-search.md\n"
+              "py run.py ict                test the ICT 2022 model, see ict-2022.md\n"
               "py run.py patty              test the patty swing, see patty-search.md\n"
               "py run.py first              the first candle with 1:1, see first-candle.md\n"
               "py run.py open               how the market moves at 9:30, see open-study.md\n"
