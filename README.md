@@ -30,6 +30,12 @@ I wanted a strategy for the 9:30 New York open that could pass a funded account.
 
 **3. A few good months mean little.** By hand I made +$994 in the first round and lost $978 in the second, with the same rules.
 
+## Can pure luck pass these rules?
+
+Rarely. I ran 972 versions on 48 sets of prices where a coin decides the direction of every minute, with the same rules. In 47 sets nothing passed, in one set two versions did. The real prices also gave two.
+
+So those two were probably not only luck, but **neither passed its test on the newer years**. More in [coin-flips.md](coin-flips.md). Thanks to the commenter who suggested it.
+
 ## How the tests try to be fair
 
 - The rules and the limits to pass were written down before each test.
@@ -98,6 +104,7 @@ Needs only Python 3, nothing to install. It can't place orders and never connect
 | `py run.py patty` | The patty swing |
 | `py run.py first` | The first candle |
 | `py run.py open` | The study of the 9:30 open |
+| `py run.py coins` | How many versions pass on coin flip days. Takes about half an hour |
 | `py run.py recent` | The one test of two strategies on 2023 to 2026. Already done |
 | `py run.py record` | Every version on 2023 to 2026, for the record |
 | `py run.py search-final` | The one test of the weak close. Already done |
