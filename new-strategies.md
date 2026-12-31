@@ -151,6 +151,15 @@ How much of the profit was just the market going up? This was calculated later, 
 
 So in the newer years more than half of the profit came from the market going up, and the rest is small enough to be luck.
 
+Can the drift alone pass the rules? The prices in [coin-flips.md](coin-flips.md) don't go up over time, so they can't answer that. The same reader suggested picking real nights at random instead. This was also done on 2027-01-01, 20,000 times for each period, with the same number of trades and the same holding times:
+
+| | Random real nights that pass |
+|---|---|
+| First round, 2016 to 2022 | 4.2% |
+| Final test, 2023 to September 2026 | 9.8% |
+
+So the drift alone gets through the first round about 1 time in 24. Rule 7 is left out, because random nights have no numbers to change, so the real share can only be lower. This is only for the weak close, not for the other strategies.
+
 With one MNQ, after costs: 66% winners, +$14,394 in total, worst trade -$2,286, worst drop -$4,776 between closed trades. In the worst case a trade was $4,480 down before it recovered.
 
 The locked years are used up now. A new idea can only be proven on prices that don't exist yet.
