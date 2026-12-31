@@ -55,6 +55,25 @@ At the end, every version also ran on 2023 to September 2026, only for the recor
 - The best sweep version of the newer years was one of the worst in the years before. That is what luck looks like.
 - **What held up best were simple ideas**: buying after a weak close and holding overnight, the "noise area", and the opening range with a wide stop. They made a profit in both periods, but not enough to pass. They don't fit an account with a $1,000 loss limit either: the first one holds overnight, and the bad stretches of the others are too big. More in [recent-years.md](recent-years.md).
 
+## Contract size: MNQ, not NQ
+
+There are two kinds of failure here. Most ideas showed no edge. A few made money in both periods, but don't fit a small account.
+
+A smaller contract doesn't solve the second kind, because **the account tests already use MNQ**, the smallest NQ contract. Most of them use 1 MNQ. Costs are about 3 points, or $6, per round trip at today's price.
+
+Worst losing stretch with 1 MNQ, as big as it would be today (a normal day's range is about $1,106):
+
+| | 2016 to 2022 | 2023 to 2026 |
+|---|---|---|
+| Weak close, overnight | $9,800 | $10,200 |
+| Noise area | $10,000 | $7,300 |
+| Noise area, buy only | $5,100 | $4,700 |
+| 5-minute opening range | $8,000 | $8,300 |
+
+The opening range with a wide stop (0.1 of a normal day's range, no target) reached a payout in about 6 of 100 simulated accounts on 2016 to 2022, and in 2 of 100 on 2023 to 2026, also with 1 MNQ.
+
+This only answers the question of size. Whether these ideas have a real edge can only be shown on new prices.
+
 ## Run it yourself
 
 Needs only Python 3, nothing to install. It can't place orders and never connects to a broker.
