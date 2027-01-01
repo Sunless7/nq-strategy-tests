@@ -41,7 +41,7 @@ So those two were probably not only luck, but **neither passed its test on the n
 - The rules and the limits to pass were written down before each test.
 - Ideas were tested on 2016 to 2022. The years 2023 to September 2026 were kept closed for final tests.
 - The more versions are tried, the higher the limit, because the best of many looks good by luck.
-- Costs are 1 point for every 10,000 points of price per trade. If stop and target are in the same minute, it counts as a stop.
+- Costs are 1 point for every 10,000 points of price per trade. If stop and target are in the same minute, it counts as a stop. Counted as a win instead, still nothing new passes: [tie-check.md](tie-check.md).
 - The program was checked on random prices, where it should find nothing, and for looking into the future.
 
 ## What to keep in mind
@@ -105,6 +105,7 @@ Needs only Python 3, nothing to install. It can't place orders and never connect
 | `py run.py first` | The first candle |
 | `py run.py open` | The study of the 9:30 open |
 | `py run.py coins` | How many versions pass on coin flip days. Takes about half an hour |
+| `py run.py ties` | The same tests with unclear minutes counted in their favour |
 | `py run.py recent` | The one test of two strategies on 2023 to 2026. Already done |
 | `py run.py record` | Every version on 2023 to 2026, for the record |
 | `py run.py search-final` | The one test of the weak close. Already done |

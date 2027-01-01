@@ -1,10 +1,11 @@
 # Start here. README.md explains every command.
 import json
+import os
 import sys
 from collections import Counter
 from pathlib import Path
 
-from nq import coins, confluence, fetch, first, ict, lucid, luck, open_study, paper, parts, patty, prices, recent, report, search, settings as S, strategy
+from nq import coins, confluence, fetch, first, ict, lucid, luck, open_study, paper, parts, patty, prices, recent, report, search, settings as S, strategy, ties
 from nq.madeup import random_days
 
 VERSIONS = [(kind, exits) for exits in S.EXITS for kind in S.KINDS]
@@ -121,6 +122,11 @@ def main(arguments):
     elif command == "coins":
         long_prices(S.PRACTICE)
         coins.show(coins.run(), S.RESULTS / "coins.csv")
+    elif command == "ties":
+        long_prices(S.PRACTICE)
+        ties.show(ties.run(), S.RESULTS / "ties.csv")
+        if "NQ_YEARS" not in os.environ:  # The same on 2023 to 2026, into results/recent
+            recent.one_test("ties")
     elif command == "record":
         long_prices(S.LOCKED)
         recent.record()
@@ -179,6 +185,7 @@ def main(arguments):
               "py run.py first              the first candle with 1:1, see first-candle.md\n"
               "py run.py open               how the market moves at 9:30, see open-study.md\n"
               "py run.py coins              how many versions pass on coin flip days, see coin-flips.md\n"
+              "py run.py ties               the failures again with unclear minutes in their favour, see tie-check.md\n"
               "py run.py recent             the one test of both paper strategies on 2023 to 2026, see recent-years.md\n"
               "py run.py record             every version on 2023 to 2026, for the record, see recent-years.md\n"
               "py run.py final              test the picked version on the locked years, once")
