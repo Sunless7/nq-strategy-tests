@@ -36,6 +36,8 @@ Rarely. I ran 972 versions on 48 sets of prices where a coin decides the directi
 
 So those two were probably not only luck, but **neither passed its test on the newer years**. More in [coin-flips.md](coin-flips.md). Thanks to the commenter who suggested it.
 
+Random nights in the real prices pass more often, because they keep the uptrend. For the weak close, which buys and holds overnight, up to 4% of 20,000 random picks of nights passed the first round. This is only for the weak close, not for the other strategies. More in [new-strategies.md](new-strategies.md).
+
 ## How the tests try to be fair
 
 - The rules and the limits to pass were written down before each test.
