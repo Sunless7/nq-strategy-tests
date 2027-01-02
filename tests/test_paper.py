@@ -159,6 +159,52 @@ class NoTrade(unittest.TestCase):
         self.assertEqual(paper.update(rows, [{**rows[0], "no": "other", "exit": 1.0}], "friday"), rows)
 
 
+class Lost(unittest.TestCase):
+    def test_market_day_before(self):
+        for name, before in (("2026-11-06", "2026-11-05"), ("2026-11-09", "2026-11-06"), ("2026-12-28", "2026-12-24"), ("2027-01-04", "2026-12-31")):
+            self.assertEqual(paper.day_before(name), before)
+
+    def test_normal_days_and_lost_days(self):
+        whole = {"2026-11-04", "2026-11-06", "2026-11-09", "2026-11-25", "2026-11-30", "2026-12-11", "2026-12-14"}
+        unknown = ["2026-11-05", "2026-11-06", "2026-11-09", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-14"]
+        why = paper.why_unknown(unknown, whole, {"2026-12-14"})
+        self.assertEqual(list(why), unknown)
+        self.assertEqual(why["2026-11-05"], (True, "prices are missing"))
+        self.assertEqual(why["2026-11-06"], (True, "prices for 2026-11-05 are missing"))
+        self.assertEqual(why["2026-11-09"], (True, "prices before 9:30 are missing"))  # Both days are whole from 9:30 to 16:00
+        self.assertEqual(why["2026-11-26"], (False, "a short day"))
+        self.assertEqual(why["2026-11-27"], (False, "a short day"))
+        self.assertEqual(why["2026-11-30"], (False, "the day after a short day"))
+        self.assertEqual(why["2026-12-14"], (False, "a new contract"))
+
+    def test_a_lost_day_stays_on_the_list(self):
+        rows = paper.update([], paper.lost_days({"2026-11-05": (True, "prices are missing"), "2026-11-26": (False, "a short day")}), "monday")
+        self.assertEqual([(r["day"], r["why"]) for r in rows], [("2026-11-05", "prices are missing")])
+        self.assertEqual(paper.update(rows, [], "friday"), rows)
+
+    def test_with_and_without_the_days_that_came_later(self):
+        trades = [ideas.Trade(f"2026-11-{d:02}", 1, 5, 10000.0, 390, 10000.0 + gain, False, 100.0) for d, gain in ((4, 51), (5, -99), (6, 11))]
+        rows = [{"day": "2026-11-05"}, {"day": "2026-11-12"}]
+        self.assertEqual(paper.without_late(trades, rows, ["2026-11-05", "2026-11-12"]), [])  # Still lost
+        line, = paper.without_late(trades, rows, ["2026-11-12"])
+        self.assertIn("2026-11-05", line)
+        self.assertIn(paper.score([trades[0], trades[2]]), line)
+        self.assertNotIn("2026-11-12", line)
+        self.assertIn("no trade on them", paper.without_late(trades[:1], rows, ["2026-11-12"])[0])
+
+    def test_summary_splits_them(self):
+        why = {"2026-11-05": (True, "prices are missing"), "2026-11-26": (False, "a short day"), "2026-11-27": (False, "a short day")}
+        text = " ".join(paper.no_summary([], why, []))
+        self.assertIn("3 days can't be judged", text)
+        self.assertIn("2 normal", text)
+        self.assertIn("1 lost to missing prices: 2026-11-05", text)
+
+    def test_no_trade_without_yesterday(self):  # A day that is not in the files at all also loses the day after it
+        views = [view(name=n) for n in ("2026-11-04", "2026-11-06", "2026-11-09")]
+        kept = paper.with_yesterday(views, {"2026-11-03", "2026-11-04", "2026-11-06", "2026-11-09"})
+        self.assertEqual([v.name for v in kept], ["2026-11-04", "2026-11-09"])
+
+
 class Account(unittest.TestCase):
     def line(self, *points):  # One trade a day with this many points
         trades = [ideas.Trade(f"{i:04}", 1, 5, 10000.0, 390, 10000.0 + p + 1, p < 0, 100.0) for i, p in enumerate(points)]

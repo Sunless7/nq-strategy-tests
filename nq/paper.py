@@ -53,6 +53,7 @@ def holidays(year):  # Weekdays on which NQ is closed or closes early
 START = "2026-09-28"           # The first day after the locked years
 FOLLOW_WEAK_CLOSE = False       # Off since 2026-12-31: it holds overnight, which the funded account doesn't allow
 LIST, OPEN_LIST, GAP_LIST = S.RESULTS / "paper.json", S.RESULTS / "paper-open.json", S.RESULTS / "paper-gap.json"
+LOST_LIST = S.RESULTS / "paper-lost.json"
 # Give up after a drop of this many D, or below zero after this many trades. Proven after this many trades at the earliest
 WEAK_CLOSE, OPENING, GAP = (9.2, 60, 100), (7.2, 500, 500), (3.1, 100, 200)
 
@@ -64,6 +65,13 @@ def next_days(name, count=2):  # The next days on which NQ trades
         if day.weekday() < 5 and day not in closed(day.year):
             out.append(day)
     return out
+
+
+def day_before(name):  # The last day before this one on which NQ trades
+    day = date.fromisoformat(name) - DAY
+    while day.weekday() > 4 or day in closed(day.year):
+        day -= DAY
+    return day.isoformat()
 
 
 def blocked(day):  # Why no trade may be open on this day, or ""
@@ -187,7 +195,36 @@ def not_judged(views, last, start=START):  # Days until "last" on which NQ trade
     return out
 
 
-def no_summary(rows, unknown, days):  # days: the ones on the trade list
+def why_unknown(unknown, whole, rolls):  # {day: (lost, why)}. Lost = it could have been judged if all prices were there. whole: the complete days
+    out = {}
+    for name in unknown:
+        before = day_before(name)
+        short, after = (day in holidays(day.year) for day in map(date.fromisoformat, (name, before)))
+        out[name] = ((False, "a short day") if short else (False, "the day after a short day") if after else (False, "a new contract") if name in rolls
+                     else (True, "prices are missing") if name not in whole else (True, f"prices for {before} are missing") if before not in whole
+                     else (True, "prices before 9:30 are missing"))
+    return out
+
+
+def lost_days(why):  # As rows for the list, where they stay for good
+    return [{"day": day, "status": "lost", "why": reason} for day, (lost, reason) in why.items() if lost]
+
+
+def without_late(trades, lost, unknown):  # The result without the days whose prices came later. lost: all days that were ever on the list
+    late = [r["day"] for r in lost if r["day"] not in unknown]
+    if not late:
+        return []
+    head = f"Prices that came later: {', '.join(late)}. "
+    if not any(t.day in late for t in trades):
+        return [head + "There was no trade on them, so the result is the same without them."]
+    return [head + f"Without them: {score([t for t in trades if t.day not in late])}"]
+
+
+def with_yesterday(views, names):  # Takes out the days whose day before has no prices at all. names: the days that have some
+    return [v for v in views if v.name < START or day_before(v.name) in names]
+
+
+def no_summary(rows, unknown, days):  # unknown: from why_unknown. days: the ones on the trade list
     out = [f"Days without a trade: {len(rows)}. " + ", ".join(f"{sum(r['no'] == why for r in rows)} times {why}" for why in dict.fromkeys(r["no"] for r in rows)) + "."
            if rows else "Days without a trade: 0."]
     done = [r for r in rows if "entry" in r]
@@ -196,7 +233,9 @@ def no_summary(rows, unknown, days):  # days: the ones on the trade list
         for why in dict.fromkeys(r["no"] for r in done):
             out.append(f"- {why}: {score(open_trades([r for r in done if r['no'] == why]))}")
     if unknown:
-        out.append(f"{len(unknown)} days can't be judged: a short day, missing prices, a new contract, or the day after one of them.")
+        lost = [day for day, (is_lost, _) in unknown.items() if is_lost]
+        out.append(f"{len(unknown)} days can't be judged: {len(unknown) - len(lost)} normal (a short day, the day after one, or a new contract) and "
+                   f"{len(lost)} lost to missing prices{': ' + ', '.join(lost) if lost else ''}.")
     both = sorted({r["day"] for r in rows} & set(days))
     if both:
         out.append(f"On both lists, because the prices changed later: {', '.join(both)}.")
@@ -206,7 +245,7 @@ def no_summary(rows, unknown, days):  # days: the ones on the trade list
 def no_table(rows, unknown):
     table = [(r["day"], [r["day"], r["no"], *(["buy" if r["way"] == 1 else "sell", clock(r["start"]), clock(r["end"]), r["why"],
                                               f"{dollars(open_trades([r])[0]):+,.0f}"] if "entry" in r else ["-"] * 5)]) for r in rows]
-    table += [(day, [day, "can't be judged", *["-"] * 5]) for day in unknown]
+    table += [(day, [day, f"{'lost' if lost else 'not judged'}: {why}", *["-"] * 5]) for day, (lost, why) in unknown.items()]
     return report.table(["Day", "Why no trade", "Would be", "In", "Out", "Why", "Dollars (1 MNQ)"], [row for _, row in sorted(table, reverse=True)])
 
 
@@ -271,7 +310,7 @@ def get_views():  # The old years only give the history the first days need
     # The downloaded day is used if it is complete. The journal fills the rest
     chosen = {**journal, **{name: d for name, d in new.items() if name not in journal or ideas.cash(d)}}
     days = old + [chosen[name] for name in sorted(chosen)]
-    return days, ideas.views(days, rolls)
+    return days, with_yesterday(ideas.views(days, rolls), {d.name for d in days}), rolls
 
 
 def keep(path, found, now):  # Brings the list in this file up to date
@@ -284,25 +323,27 @@ def keep(path, found, now):  # Brings the list in this file up to date
 
 
 def run():
-    days, views = get_views()
+    days, views, rolls = get_views()
     order = {d.name: i for i, d in enumerate(days)}
     now = datetime.now().isoformat(" ", "minutes")
-    full = [d for d in days if ideas.cash(d)][-1].name
+    whole = [d.name for d in days if ideas.cash(d)]
+    full = whole[-1]
     last = days[-1].bars[-1]
     head = (f"Prices until {(prices.EPOCH + timedelta(seconds=last[0])).date()} {report.clock(last[0])} New York time. Last full day: {full}.")
     print(head)
     page = ""
+    unknown = why_unknown(not_judged(views, full), set(whole), rolls)  # The same days for both strategies
+    lost = keep(LOST_LIST, lost_days(unknown), now)
     for title, path, rule, no, limits, before in (
             ("Opening gap that stays open: trades from 9:36 to 10:29", GAP_LIST, gap_stays_open, gap_no, GAP,
              "+0.014 D a trade in 2016 to 2022, but a small loss in 2017, 2018 and 2019."),
             ("5-minute opening range: trades at 9:35", OPEN_LIST, ideas.orb5, open_no, OPENING, "+0.023 D a trade in 2016 to 2022. It did not pass there.")):
         listed = keep(path, follow_open(views, rule=rule), now)
         trades = open_trades(listed)
-        text = open_summary(trades, verdict(trades, views, order, limits), account(trades, views))
+        text = open_summary(trades, verdict(trades, views, order, limits), account(trades, views)) + without_late(trades, lost, unknown)
         print("\n".join(["", title.upper(), *text]))
         page += open_page(title, listed, trades, text, before)
         quiet = keep(path.with_name(path.stem + "-no-trade.json"), no_trades(views, rule, no), now)
-        unknown = not_judged(views, full)
         text = no_summary(quiet, unknown, [t.day for t in trades])
         print("\n".join(text))
         page += ("<h3>Days without a trade</h3>" + note(text) + no_table(quiet, unknown)

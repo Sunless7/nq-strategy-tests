@@ -1,0 +1,30 @@
+[
+ {
+  "day": "2026-09-28",
+  "status": "lost",
+  "why": "prices are missing",
+  "added": "2027-01-02 15:13",
+  "live": false
+ },
+ {
+  "day": "2026-09-29",
+  "status": "lost",
+  "why": "prices for 2026-09-28 are missing",
+  "added": "2027-01-02 15:13",
+  "live": false
+ },
+ {
+  "day": "2026-11-05",
+  "status": "lost",
+  "why": "prices are missing",
+  "added": "2027-01-02 15:13",
+  "live": false
+ },
+ {
+  "day": "2026-11-06",
+  "status": "lost",
+  "why": "prices for 2026-11-05 are missing",
+  "added": "2027-01-02 15:13",
+  "live": false
+ }
+]

@@ -124,6 +124,23 @@ A saved day is never changed afterwards. Days the program can't judge (short day
 
 The skipped days of the opening range have no direction or no valid stop, so there is nothing to calculate.
 
+# Days lost to missing prices
+
+Written on 2027-01-02, **before** the program could list these days. The idea came from a reader: a trade that is missing from the record should not be missing without a word. It doesn't change the rules above.
+
+- **The program isn't live.** It works out the trades afterwards, from saved 1-minute prices. So a computer that was off can't lose a trade, but missing prices can.
+- **Every day is on one list:** a trade, no trade with the reason, or "can't be judged". The days that can't be judged are split in two:
+  - **Normal:** a short day, the day after one, or the first day of a new contract. The backtest didn't trade on them either.
+  - **Lost:** every other one. Its own prices are missing, or those of the day before, which both strategies need.
+- **The list of lost days is kept.** A day stays on it, also when its prices come later.
+- **If the prices come later,** the day is judged with the same rules and counts like every other day. The result is then also shown without these days, so everybody can see if they make a difference.
+- **If they never come,** nobody knows what the trade would have been. It isn't guessed.
+- **When is a day complete?** The 9:30 minute must be there, prices must go on until at least 15:55, and at most 15 of the 385 minutes before 15:55 may be missing. A missing minute repeats the last price. This was already so.
+
+Only days up to the last complete day are checked. Later ones are still waiting for their prices.
+
+Note, added on 2027-01-02 after the program was ready: four days are lost so far, 28 and 29 September and 5 and 6 November 2026. To test the program, the hole on 5 November was filled with made-up prices. With them, 5 and 6 November together made money for both strategies. That is not a result and it is not counted. But it is a reason for one more rule: **if old holes are filled, then all of them at the same time**, never only the days that look good.
+
 # The pretend Lucid Flex 25K accounts
 
 - One account for each strategy, started on 28 September 2026 with 1 MNQ and real dollar amounts. The account rules are in [lucid-search.md](lucid-search.md).
